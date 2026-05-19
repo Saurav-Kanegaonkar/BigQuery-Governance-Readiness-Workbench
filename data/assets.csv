@@ -1,0 +1,49 @@
+asset_id,project_id,dataset_name,table_name,asset_type,domain,owner_team,steward,criticality,row_count,monthly_query_count,bi_dependency_count,pii_classification,freshness_sla_hours,freshness_attainment_pct,definition_coverage_pct,lineage_confidence_pct,open_incidents,certified_status
+BQ001,analytics-prod,crm_curated,account_daily_snapshot,fact,Revenue Operations,Analytics,Data Governance,Tier 3,303310485,1093,4,Internal,4,90.9,52.5,86.7,6,Candidate
+BQ002,analytics-prod,crm_curated,customer_profile_dim,dimension,Revenue Operations,BI COE,BI COE,Tier 1,711771909,2134,7,Restricted,12,81.0,88.4,88.0,8,Not certified
+BQ003,analytics-prod,crm_curated,subscription_events,fact,Revenue Operations,Data Platform,Data Governance,Tier 1,371016614,176,10,Internal,2,91.1,65.2,80.7,1,Certified
+BQ004,analytics-prod,crm_curated,campaign_performance_daily,mart,Revenue Operations,Data Platform,Platform Steward,Tier 1,553276696,418,14,Internal,6,83.3,80.4,84.2,3,Candidate
+BQ005,analytics-prod,crm_curated,support_case_fact,fact,Revenue Operations,Analytics,BI COE,Tier 2,633464884,2353,3,Restricted,4,97.4,78.0,100,0,Not certified
+BQ006,analytics-prod,crm_curated,invoice_line_items,fact,Revenue Operations,Data Platform,Platform Steward,Tier 3,619072118,1322,7,None,8,99.5,75.0,91.1,5,Not certified
+BQ007,analytics-prod,crm_curated,product_usage_events,event,Revenue Operations,Data Platform,Platform Steward,Tier 1,453461013,1759,6,Restricted,1,86.7,62.5,55.4,0,Candidate
+BQ008,analytics-prod,crm_curated,executive_kpi_mart,mart,Revenue Operations,Analytics,Revenue Analytics,Tier 3,35571992,3894,5,Restricted,6,83.2,71.6,95.4,1,Not certified
+BQ009,analytics-prod,cx_curated,account_daily_snapshot,fact,Customer Experience,BI COE,Revenue Analytics,Tier 3,495205269,1199,5,Confidential,4,93.8,92.6,72.8,2,Candidate
+BQ010,analytics-prod,cx_curated,customer_profile_dim,dimension,Customer Experience,Data Platform,Platform Steward,Tier 2,160725050,382,1,Internal,12,94.3,88.6,63.8,4,Certified
+BQ011,analytics-prod,cx_curated,subscription_events,fact,Customer Experience,Analytics,Platform Steward,Tier 1,129827951,1980,2,Internal,2,77.7,66.2,70.8,7,Candidate
+BQ012,analytics-prod,cx_curated,campaign_performance_daily,mart,Customer Experience,Analytics,BI COE,Tier 2,186632824,2932,5,None,6,77.9,98.2,89.1,4,Not certified
+BQ013,analytics-prod,cx_curated,support_case_fact,fact,Customer Experience,Data Platform,BI COE,Tier 1,324872439,1428,12,Restricted,4,94.2,76.2,45.8,8,Candidate
+BQ014,analytics-prod,cx_curated,invoice_line_items,fact,Customer Experience,Data Platform,Data Governance,Tier 1,603076080,938,10,Internal,8,98.5,81.7,72.6,2,Not certified
+BQ015,analytics-prod,cx_curated,product_usage_events,event,Customer Experience,BI COE,Data Governance,Tier 1,517241268,364,2,None,1,95.4,61.2,80.2,8,Candidate
+BQ016,analytics-prod,cx_curated,executive_kpi_mart,mart,Customer Experience,Domain Ops,Revenue Analytics,Tier 3,724328133,1353,1,Internal,6,96.5,74.1,93.6,0,Candidate
+BQ017,analytics-prod,finance_curated,account_daily_snapshot,fact,Finance,Analytics,Platform Steward,Tier 1,403928981,3496,5,None,4,76.8,43.8,97.9,6,Candidate
+BQ018,analytics-prod,finance_curated,customer_profile_dim,dimension,Finance,BI COE,Platform Steward,Tier 1,553127678,3247,9,None,12,73.3,70.0,57.6,2,Certified
+BQ019,analytics-prod,finance_curated,subscription_events,fact,Finance,BI COE,Data Governance,Tier 1,155746438,246,5,Restricted,2,90.4,59.3,77.8,0,Not certified
+BQ020,analytics-prod,finance_curated,campaign_performance_daily,mart,Finance,Data Platform,Platform Steward,Tier 1,222179101,3718,1,Confidential,6,96.5,90.3,75.1,8,Certified
+BQ021,analytics-prod,finance_curated,support_case_fact,fact,Finance,Analytics,Platform Steward,Tier 3,155848992,2258,6,Restricted,4,89.1,79.7,85.1,2,Certified
+BQ022,analytics-prod,finance_curated,invoice_line_items,fact,Finance,Analytics,Data Governance,Tier 2,218777576,2691,9,Confidential,8,100,85.8,90.4,8,Not certified
+BQ023,analytics-prod,finance_curated,product_usage_events,event,Finance,Domain Ops,BI COE,Tier 2,56578655,1730,1,Internal,1,87.2,66.2,70.4,8,Certified
+BQ024,analytics-prod,finance_curated,executive_kpi_mart,mart,Finance,BI COE,BI COE,Tier 2,230562836,2917,12,Restricted,6,90.5,83.1,93.8,4,Not certified
+BQ025,analytics-prod,marketing_curated,account_daily_snapshot,fact,Marketing,Domain Ops,Data Governance,Tier 1,549394238,2007,5,Internal,4,94.9,61.1,79.6,2,Candidate
+BQ026,analytics-prod,marketing_curated,customer_profile_dim,dimension,Marketing,Analytics,Revenue Analytics,Tier 3,504474925,2845,13,Confidential,12,83.4,81.8,68.1,0,Candidate
+BQ027,analytics-prod,marketing_curated,subscription_events,fact,Marketing,Data Platform,BI COE,Tier 3,736802398,1839,9,Restricted,2,99.9,69.5,73.5,8,Candidate
+BQ028,analytics-prod,marketing_curated,campaign_performance_daily,mart,Marketing,Analytics,Platform Steward,Tier 3,44317983,3526,14,None,6,94.0,94.2,75.0,0,Certified
+BQ029,analytics-prod,marketing_curated,support_case_fact,fact,Marketing,BI COE,BI COE,Tier 2,158270803,3327,12,None,4,67.6,69.8,96.2,1,Candidate
+BQ030,analytics-prod,marketing_curated,invoice_line_items,fact,Marketing,Data Platform,BI COE,Tier 2,352311586,2560,12,Internal,8,88.9,69.9,83.2,6,Not certified
+BQ031,analytics-prod,marketing_curated,product_usage_events,event,Marketing,Domain Ops,Platform Steward,Tier 1,132628497,3495,12,Internal,1,87.2,67.7,85.6,5,Certified
+BQ032,analytics-prod,marketing_curated,executive_kpi_mart,mart,Marketing,Data Platform,Revenue Analytics,Tier 2,159782582,2182,7,Restricted,6,100,74.0,71.6,6,Certified
+BQ033,analytics-prod,product_curated,account_daily_snapshot,fact,Product Analytics,BI COE,Platform Steward,Tier 3,144245128,2963,14,Internal,4,92.0,92.5,93.2,6,Not certified
+BQ034,analytics-prod,product_curated,customer_profile_dim,dimension,Product Analytics,Data Platform,Revenue Analytics,Tier 2,711821904,463,12,None,12,100,98.8,82.1,2,Candidate
+BQ035,analytics-prod,product_curated,subscription_events,fact,Product Analytics,Analytics,Platform Steward,Tier 1,638676755,366,1,Confidential,2,96.3,94.7,95.4,4,Not certified
+BQ036,analytics-prod,product_curated,campaign_performance_daily,mart,Product Analytics,Analytics,BI COE,Tier 1,247643129,3384,9,None,6,73.7,80.7,80.5,7,Certified
+BQ037,analytics-prod,product_curated,support_case_fact,fact,Product Analytics,Data Platform,Revenue Analytics,Tier 2,433464250,2193,1,Confidential,4,90.2,100,96.0,7,Certified
+BQ038,analytics-prod,product_curated,invoice_line_items,fact,Product Analytics,Domain Ops,Data Governance,Tier 2,615363258,2147,6,Restricted,8,84.5,77.6,85.2,3,Certified
+BQ039,analytics-prod,product_curated,product_usage_events,event,Product Analytics,Analytics,BI COE,Tier 2,159014666,1446,12,None,1,93.9,94.8,96.4,1,Certified
+BQ040,analytics-prod,product_curated,executive_kpi_mart,mart,Product Analytics,BI COE,BI COE,Tier 2,513672755,2093,11,Confidential,6,90.2,100,91.5,2,Not certified
+BQ041,analytics-prod,supply_chain_curated,account_daily_snapshot,fact,Supply Chain,Domain Ops,Platform Steward,Tier 3,661868135,2027,1,Internal,4,91.2,79.2,65.3,0,Certified
+BQ042,analytics-prod,supply_chain_curated,customer_profile_dim,dimension,Supply Chain,Data Platform,Platform Steward,Tier 2,707636574,1767,9,None,12,100,100,54.5,0,Certified
+BQ043,analytics-prod,supply_chain_curated,subscription_events,fact,Supply Chain,BI COE,Platform Steward,Tier 2,363749066,1612,5,Confidential,2,87.6,67.5,100,1,Certified
+BQ044,analytics-prod,supply_chain_curated,campaign_performance_daily,mart,Supply Chain,Domain Ops,Revenue Analytics,Tier 1,253262270,1008,12,Internal,6,92.1,76.7,84.9,8,Certified
+BQ045,analytics-prod,supply_chain_curated,support_case_fact,fact,Supply Chain,BI COE,Data Governance,Tier 2,506514021,295,2,Internal,4,100,51.9,68.6,6,Certified
+BQ046,analytics-prod,supply_chain_curated,invoice_line_items,fact,Supply Chain,Domain Ops,Data Governance,Tier 2,185601056,396,13,Restricted,8,100.0,73.0,93.3,4,Candidate
+BQ047,analytics-prod,supply_chain_curated,product_usage_events,event,Supply Chain,BI COE,Revenue Analytics,Tier 3,421028367,1804,10,Internal,1,88.6,91.1,97.1,2,Candidate
+BQ048,analytics-prod,supply_chain_curated,executive_kpi_mart,mart,Supply Chain,Domain Ops,Data Governance,Tier 1,468106760,1233,9,Confidential,6,86.7,99.8,95.5,4,Candidate

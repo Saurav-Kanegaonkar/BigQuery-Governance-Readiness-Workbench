@@ -1,15 +1,17 @@
 # Executive Findings
 
-## What I analyzed
+## What I Analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for BigQuery data governance and reporting controls.
+I analyzed a synthetic BigQuery governance environment with 48 table assets, 383 column records, 144 lineage records, 240 quality checks, 110 BI report logic records, 144 access reviews, and 144 remediation actions.
 
 ## Findings
 
-- The highest-priority data asset is DAT011 with a priority score of 103.24.
-- The top queue combines 50.5 average risk with 80.7 quality score and $920,862 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- Average governance readiness is 73.7 across the modeled table portfolio.
+- 7 tables are ready to certify, 27 need owner validation, and 14 should be remediated before recurring BI use.
+- The highest-priority table is `analytics-prod.cx_curated.support_case_fact`, driven by a 63.9 readiness score, high BI dependency, open incidents, and unresolved control gaps.
+- There are 99 open quality exceptions and 43 assets with documentation gaps, which means the operating issue is not only data quality. It is also weak definition coverage and inconsistent reporting logic.
+- BI-facing controls matter because 110 reports rely on the modeled warehouse assets across Power BI, Tableau, and Looker.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which data asset risks need action, validation, or monitoring.
+Use the readiness queue as the weekly governance operating artifact. Start with remediation-lane tables that have high BI dependency, unresolved quality failures, and missing definitions. Then move validation-lane tables through steward review so reports can be certified with documented logic, source lineage, and clear ownership.

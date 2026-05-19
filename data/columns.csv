@@ -1,0 +1,384 @@
+asset_id,column_name,ordinal_position,data_type,classification,business_definition,definition_status,source_system
+BQ001,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Salesforce
+BQ001,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ001,event_timestamp,3,TIMESTAMP,Internal,,Missing,Salesforce
+BQ001,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,Salesforce
+BQ001,gross_revenue,5,NUMERIC,Confidential,,Missing,Salesforce
+BQ001,net_revenue,6,NUMERIC,Confidential,,Missing,Salesforce
+BQ002,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Salesforce
+BQ002,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ002,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Salesforce
+BQ002,reporting_date,4,DATE,Internal,,Missing,Salesforce
+BQ002,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Salesforce
+BQ002,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Salesforce
+BQ002,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Salesforce
+BQ002,region,8,STRING,Internal,Business region,Needs revision,Salesforce
+BQ002,segment,9,STRING,Internal,Customer or operating segment,Approved,Salesforce
+BQ002,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,Salesforce
+BQ003,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Salesforce
+BQ003,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ003,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,Salesforce
+BQ003,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Salesforce
+BQ003,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Salesforce
+BQ003,net_revenue,6,NUMERIC,Confidential,,Missing,Salesforce
+BQ003,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Salesforce
+BQ003,region,8,STRING,Internal,Business region,Approved,Salesforce
+BQ004,customer_id,1,STRING,Confidential,,Missing,Salesforce
+BQ004,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ004,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Salesforce
+BQ004,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Salesforce
+BQ004,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Salesforce
+BQ004,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Salesforce
+BQ005,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,Salesforce
+BQ005,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Salesforce
+BQ005,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Salesforce
+BQ005,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Salesforce
+BQ005,gross_revenue,5,NUMERIC,Confidential,,Missing,Salesforce
+BQ005,net_revenue,6,NUMERIC,Confidential,,Missing,Salesforce
+BQ005,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Salesforce
+BQ006,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Salesforce
+BQ006,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ006,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Salesforce
+BQ006,reporting_date,4,DATE,Internal,,Missing,Salesforce
+BQ006,gross_revenue,5,NUMERIC,Internal,,Missing,Salesforce
+BQ006,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Salesforce
+BQ006,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Salesforce
+BQ006,region,8,STRING,Internal,Business region,Approved,Salesforce
+BQ006,segment,9,STRING,Internal,Customer or operating segment,Approved,Salesforce
+BQ007,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Salesforce
+BQ007,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ007,event_timestamp,3,TIMESTAMP,Internal,,Missing,Salesforce
+BQ007,reporting_date,4,DATE,Internal,,Missing,Salesforce
+BQ007,gross_revenue,5,NUMERIC,Confidential,,Missing,Salesforce
+BQ007,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Salesforce
+BQ007,active_users,7,INTEGER,Internal,,Missing,Salesforce
+BQ007,region,8,STRING,Internal,Business region,Needs revision,Salesforce
+BQ007,segment,9,STRING,Internal,Customer or operating segment,Needs revision,Salesforce
+BQ008,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,Salesforce
+BQ008,account_id,2,STRING,Internal,Unique account identifier,Approved,Salesforce
+BQ008,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,Salesforce
+BQ008,reporting_date,4,DATE,Internal,,Missing,Salesforce
+BQ008,gross_revenue,5,NUMERIC,Confidential,,Missing,Salesforce
+BQ008,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Salesforce
+BQ009,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Zendesk
+BQ009,account_id,2,STRING,Internal,Unique account identifier,Approved,Zendesk
+BQ009,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ009,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ009,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Zendesk
+BQ009,net_revenue,6,NUMERIC,Confidential,,Missing,Zendesk
+BQ009,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Zendesk
+BQ010,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Zendesk
+BQ010,account_id,2,STRING,Internal,Unique account identifier,Approved,Zendesk
+BQ010,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ010,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ010,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Zendesk
+BQ010,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Zendesk
+BQ011,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Zendesk
+BQ011,account_id,2,STRING,Internal,Unique account identifier,Approved,Zendesk
+BQ011,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ011,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,Zendesk
+BQ011,gross_revenue,5,NUMERIC,Confidential,,Missing,Zendesk
+BQ011,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Zendesk
+BQ011,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ012,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Zendesk
+BQ012,account_id,2,STRING,Internal,Unique account identifier,Approved,Zendesk
+BQ012,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ012,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ012,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Zendesk
+BQ012,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Zendesk
+BQ012,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ012,region,8,STRING,Internal,Business region,Approved,Zendesk
+BQ013,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Zendesk
+BQ013,account_id,2,STRING,Internal,,Missing,Zendesk
+BQ013,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ013,reporting_date,4,DATE,Internal,,Missing,Zendesk
+BQ013,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Needs revision,Zendesk
+BQ013,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Zendesk
+BQ013,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ014,customer_id,1,STRING,Confidential,,Missing,Zendesk
+BQ014,account_id,2,STRING,Internal,Unique account identifier,Approved,Zendesk
+BQ014,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Zendesk
+BQ014,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ014,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Zendesk
+BQ014,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Zendesk
+BQ014,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ014,region,8,STRING,Internal,Business region,Approved,Zendesk
+BQ015,customer_id,1,STRING,Internal,,Missing,Zendesk
+BQ015,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Zendesk
+BQ015,event_timestamp,3,TIMESTAMP,Internal,,Missing,Zendesk
+BQ015,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ015,gross_revenue,5,NUMERIC,Internal,,Missing,Zendesk
+BQ015,net_revenue,6,NUMERIC,Internal,,Missing,Zendesk
+BQ015,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ015,region,8,STRING,Internal,,Missing,Zendesk
+BQ015,segment,9,STRING,Internal,Customer or operating segment,Approved,Zendesk
+BQ015,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,Zendesk
+BQ016,customer_id,1,STRING,Confidential,,Missing,Zendesk
+BQ016,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Zendesk
+BQ016,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,Zendesk
+BQ016,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Zendesk
+BQ016,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Zendesk
+BQ016,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Zendesk
+BQ016,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Zendesk
+BQ016,region,8,STRING,Internal,Business region,Approved,Zendesk
+BQ017,customer_id,1,STRING,Internal,,Missing,ERP
+BQ017,account_id,2,STRING,Internal,,Missing,ERP
+BQ017,event_timestamp,3,TIMESTAMP,Internal,,Missing,ERP
+BQ017,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,ERP
+BQ017,gross_revenue,5,NUMERIC,Internal,,Missing,ERP
+BQ017,net_revenue,6,NUMERIC,Internal,,Missing,ERP
+BQ017,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,ERP
+BQ017,region,8,STRING,Internal,Business region,Needs revision,ERP
+BQ017,segment,9,STRING,Internal,Customer or operating segment,Approved,ERP
+BQ017,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,ERP
+BQ018,customer_id,1,STRING,Internal,Unique customer identifier,Approved,ERP
+BQ018,account_id,2,STRING,Internal,,Missing,ERP
+BQ018,event_timestamp,3,TIMESTAMP,Internal,,Missing,ERP
+BQ018,reporting_date,4,DATE,Internal,,Missing,ERP
+BQ018,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,ERP
+BQ018,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,ERP
+BQ018,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,ERP
+BQ019,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,ERP
+BQ019,account_id,2,STRING,Internal,,Missing,ERP
+BQ019,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,ERP
+BQ019,reporting_date,4,DATE,Internal,,Missing,ERP
+BQ019,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Needs revision,ERP
+BQ019,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,ERP
+BQ020,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,ERP
+BQ020,account_id,2,STRING,Internal,Unique account identifier,Approved,ERP
+BQ020,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,ERP
+BQ020,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,ERP
+BQ020,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,ERP
+BQ020,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,ERP
+BQ020,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,ERP
+BQ020,region,8,STRING,Internal,Business region,Needs revision,ERP
+BQ021,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,ERP
+BQ021,account_id,2,STRING,Internal,Unique account identifier,Approved,ERP
+BQ021,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,ERP
+BQ021,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,ERP
+BQ021,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,ERP
+BQ021,net_revenue,6,NUMERIC,Confidential,,Missing,ERP
+BQ021,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,ERP
+BQ021,region,8,STRING,Internal,,Missing,ERP
+BQ021,segment,9,STRING,Internal,Customer or operating segment,Approved,ERP
+BQ021,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,ERP
+BQ022,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,ERP
+BQ022,account_id,2,STRING,Internal,Unique account identifier,Approved,ERP
+BQ022,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,ERP
+BQ022,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,ERP
+BQ022,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,ERP
+BQ022,net_revenue,6,NUMERIC,Confidential,,Missing,ERP
+BQ022,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,ERP
+BQ022,region,8,STRING,Internal,,Missing,ERP
+BQ022,segment,9,STRING,Internal,Customer or operating segment,Approved,ERP
+BQ022,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Needs revision,ERP
+BQ023,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,ERP
+BQ023,account_id,2,STRING,Internal,Unique account identifier,Approved,ERP
+BQ023,event_timestamp,3,TIMESTAMP,Internal,,Missing,ERP
+BQ023,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,ERP
+BQ023,gross_revenue,5,NUMERIC,Confidential,,Missing,ERP
+BQ023,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,ERP
+BQ023,active_users,7,INTEGER,Internal,,Missing,ERP
+BQ023,region,8,STRING,Internal,,Missing,ERP
+BQ023,segment,9,STRING,Internal,Customer or operating segment,Approved,ERP
+BQ023,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,ERP
+BQ024,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,ERP
+BQ024,account_id,2,STRING,Internal,Unique account identifier,Approved,ERP
+BQ024,event_timestamp,3,TIMESTAMP,Internal,,Missing,ERP
+BQ024,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,ERP
+BQ024,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,ERP
+BQ024,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Needs revision,ERP
+BQ025,customer_id,1,STRING,Confidential,,Missing,Ad platforms
+BQ025,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Ad platforms
+BQ025,event_timestamp,3,TIMESTAMP,Internal,,Missing,Ad platforms
+BQ025,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Ad platforms
+BQ025,gross_revenue,5,NUMERIC,Confidential,,Missing,Ad platforms
+BQ025,net_revenue,6,NUMERIC,Confidential,,Missing,Ad platforms
+BQ025,active_users,7,INTEGER,Internal,,Missing,Ad platforms
+BQ025,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ026,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Ad platforms
+BQ026,account_id,2,STRING,Internal,Unique account identifier,Approved,Ad platforms
+BQ026,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,Ad platforms
+BQ026,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Ad platforms
+BQ026,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Ad platforms
+BQ026,net_revenue,6,NUMERIC,Confidential,,Missing,Ad platforms
+BQ026,active_users,7,INTEGER,Internal,,Missing,Ad platforms
+BQ026,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ026,segment,9,STRING,Internal,Customer or operating segment,Approved,Ad platforms
+BQ026,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,Ad platforms
+BQ027,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Ad platforms
+BQ027,account_id,2,STRING,Internal,Unique account identifier,Approved,Ad platforms
+BQ027,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Ad platforms
+BQ027,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Ad platforms
+BQ027,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Ad platforms
+BQ027,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Ad platforms
+BQ027,active_users,7,INTEGER,Internal,,Missing,Ad platforms
+BQ027,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ027,segment,9,STRING,Internal,Customer or operating segment,Approved,Ad platforms
+BQ028,customer_id,1,STRING,Internal,Unique customer identifier,Needs revision,Ad platforms
+BQ028,account_id,2,STRING,Internal,Unique account identifier,Approved,Ad platforms
+BQ028,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Ad platforms
+BQ028,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Ad platforms
+BQ028,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Ad platforms
+BQ028,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Ad platforms
+BQ028,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Ad platforms
+BQ029,customer_id,1,STRING,Internal,,Missing,Ad platforms
+BQ029,account_id,2,STRING,Internal,,Missing,Ad platforms
+BQ029,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Ad platforms
+BQ029,reporting_date,4,DATE,Internal,,Missing,Ad platforms
+BQ029,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Ad platforms
+BQ029,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Ad platforms
+BQ029,active_users,7,INTEGER,Internal,,Missing,Ad platforms
+BQ029,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ029,segment,9,STRING,Internal,Customer or operating segment,Approved,Ad platforms
+BQ029,source_updated_at,10,TIMESTAMP,Internal,,Missing,Ad platforms
+BQ030,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,Ad platforms
+BQ030,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Ad platforms
+BQ030,event_timestamp,3,TIMESTAMP,Internal,,Missing,Ad platforms
+BQ030,reporting_date,4,DATE,Internal,,Missing,Ad platforms
+BQ030,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Ad platforms
+BQ030,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Ad platforms
+BQ030,active_users,7,INTEGER,Internal,,Missing,Ad platforms
+BQ030,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ031,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Ad platforms
+BQ031,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Ad platforms
+BQ031,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Ad platforms
+BQ031,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Ad platforms
+BQ031,gross_revenue,5,NUMERIC,Confidential,,Missing,Ad platforms
+BQ031,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Ad platforms
+BQ032,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,Ad platforms
+BQ032,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Ad platforms
+BQ032,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Needs revision,Ad platforms
+BQ032,reporting_date,4,DATE,Internal,,Missing,Ad platforms
+BQ032,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Ad platforms
+BQ032,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Ad platforms
+BQ032,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Ad platforms
+BQ032,region,8,STRING,Internal,Business region,Approved,Ad platforms
+BQ032,segment,9,STRING,Internal,Customer or operating segment,Approved,Ad platforms
+BQ033,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Event stream
+BQ033,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ033,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ033,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ033,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Event stream
+BQ033,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Needs revision,Event stream
+BQ033,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ034,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Event stream
+BQ034,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ034,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ034,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ034,gross_revenue,5,NUMERIC,Internal,,Missing,Event stream
+BQ034,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Event stream
+BQ034,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ034,region,8,STRING,Internal,Business region,Approved,Event stream
+BQ034,segment,9,STRING,Internal,Customer or operating segment,Approved,Event stream
+BQ034,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,Event stream
+BQ035,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Event stream
+BQ035,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ035,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ035,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ035,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Event stream
+BQ035,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Event stream
+BQ035,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ035,region,8,STRING,Internal,Business region,Approved,Event stream
+BQ035,segment,9,STRING,Internal,Customer or operating segment,Needs revision,Event stream
+BQ036,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Event stream
+BQ036,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ036,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ036,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ036,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Event stream
+BQ036,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Event stream
+BQ036,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ036,region,8,STRING,Internal,Business region,Approved,Event stream
+BQ037,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Event stream
+BQ037,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ037,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ037,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ037,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Event stream
+BQ037,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Needs revision,Event stream
+BQ038,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Event stream
+BQ038,account_id,2,STRING,Internal,,Missing,Event stream
+BQ038,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ038,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,Event stream
+BQ038,gross_revenue,5,NUMERIC,Confidential,,Missing,Event stream
+BQ038,net_revenue,6,NUMERIC,Confidential,,Missing,Event stream
+BQ038,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ038,region,8,STRING,Internal,Business region,Needs revision,Event stream
+BQ039,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Event stream
+BQ039,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ039,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ039,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ039,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Event stream
+BQ039,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Event stream
+BQ039,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ039,region,8,STRING,Internal,Business region,Approved,Event stream
+BQ039,segment,9,STRING,Internal,Customer or operating segment,Approved,Event stream
+BQ040,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Event stream
+BQ040,account_id,2,STRING,Internal,Unique account identifier,Approved,Event stream
+BQ040,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Event stream
+BQ040,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Event stream
+BQ040,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Event stream
+BQ040,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Event stream
+BQ040,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Event stream
+BQ040,region,8,STRING,Internal,Business region,Approved,Event stream
+BQ040,segment,9,STRING,Internal,Customer or operating segment,Approved,Event stream
+BQ041,customer_id,1,STRING,Confidential,Unique customer identifier,Needs revision,Order management
+BQ041,account_id,2,STRING,Internal,Unique account identifier,Approved,Order management
+BQ041,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ041,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Order management
+BQ041,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ041,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Order management
+BQ041,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Order management
+BQ041,region,8,STRING,Internal,Business region,Approved,Order management
+BQ042,customer_id,1,STRING,Internal,Unique customer identifier,Approved,Order management
+BQ042,account_id,2,STRING,Internal,Unique account identifier,Approved,Order management
+BQ042,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ042,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Order management
+BQ042,gross_revenue,5,NUMERIC,Internal,Gross recognized revenue,Approved,Order management
+BQ042,net_revenue,6,NUMERIC,Internal,Revenue after credits and adjustments,Approved,Order management
+BQ042,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Needs revision,Order management
+BQ043,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Order management
+BQ043,account_id,2,STRING,Internal,,Missing,Order management
+BQ043,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ043,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Order management
+BQ043,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ043,net_revenue,6,NUMERIC,Confidential,,Missing,Order management
+BQ043,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Order management
+BQ044,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Order management
+BQ044,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Order management
+BQ044,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ044,reporting_date,4,DATE,Internal,,Missing,Order management
+BQ044,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ044,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Order management
+BQ045,customer_id,1,STRING,Confidential,,Missing,Order management
+BQ045,account_id,2,STRING,Internal,,Missing,Order management
+BQ045,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ045,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Order management
+BQ045,gross_revenue,5,NUMERIC,Confidential,,Missing,Order management
+BQ045,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Order management
+BQ046,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Order management
+BQ046,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Order management
+BQ046,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ046,reporting_date,4,DATE,Internal,Date used for BI reporting,Approved,Order management
+BQ046,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ046,net_revenue,6,NUMERIC,Confidential,,Missing,Order management
+BQ046,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Order management
+BQ046,region,8,STRING,Internal,,Missing,Order management
+BQ046,segment,9,STRING,Internal,Customer or operating segment,Approved,Order management
+BQ046,source_updated_at,10,TIMESTAMP,Internal,Source system update timestamp,Approved,Order management
+BQ047,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Order management
+BQ047,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Order management
+BQ047,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ047,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,Order management
+BQ047,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ047,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Order management
+BQ047,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Order management
+BQ047,region,8,STRING,Internal,Business region,Approved,Order management
+BQ047,segment,9,STRING,Internal,Customer or operating segment,Approved,Order management
+BQ048,customer_id,1,STRING,Confidential,Unique customer identifier,Approved,Order management
+BQ048,account_id,2,STRING,Internal,Unique account identifier,Needs revision,Order management
+BQ048,event_timestamp,3,TIMESTAMP,Internal,Event capture timestamp,Approved,Order management
+BQ048,reporting_date,4,DATE,Internal,Date used for BI reporting,Needs revision,Order management
+BQ048,gross_revenue,5,NUMERIC,Confidential,Gross recognized revenue,Approved,Order management
+BQ048,net_revenue,6,NUMERIC,Confidential,Revenue after credits and adjustments,Approved,Order management
+BQ048,active_users,7,INTEGER,Internal,Distinct active users by reporting date,Approved,Order management
+BQ048,region,8,STRING,Internal,Business region,Needs revision,Order management

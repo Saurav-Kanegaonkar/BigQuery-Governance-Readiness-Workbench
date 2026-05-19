@@ -1,0 +1,100 @@
+check_id,asset_id,check_type,status,severity,expected_rule,observed_value,remediation_owner
+QC0010,BQ002,accepted values,Warning,Medium,controlled fields match approved domain values,88.7,BI COE
+QC0022,BQ005,completeness,Warning,Medium,required fields are at least 98 percent populated,81.6,Analytics
+QC0027,BQ006,completeness,Warning,Medium,required fields are at least 98 percent populated,100,Data Platform
+QC0029,BQ006,schema drift,Warning,Medium,no unapproved column additions or type changes,100,Data Platform
+QC0031,BQ007,freshness,Warning,Medium,loaded within 1 hours,100,Data Platform
+QC0033,BQ007,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,100,Data Platform
+QC0046,BQ010,freshness,Warning,Medium,loaded within 12 hours,100,Data Platform
+QC0047,BQ010,completeness,Warning,Medium,required fields are at least 98 percent populated,80.4,Data Platform
+QC0066,BQ014,freshness,Warning,Medium,loaded within 8 hours,83.8,Data Platform
+QC0068,BQ014,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,93.1,Data Platform
+QC0071,BQ015,freshness,Warning,Medium,loaded within 1 hours,83.7,BI COE
+QC0072,BQ015,completeness,Warning,Medium,required fields are at least 98 percent populated,100,BI COE
+QC0094,BQ019,schema drift,Warning,Medium,no unapproved column additions or type changes,94.1,BI COE
+QC0097,BQ020,completeness,Warning,Medium,required fields are at least 98 percent populated,100,Data Platform
+QC0102,BQ021,completeness,Warning,Medium,required fields are at least 98 percent populated,91.7,Analytics
+QC0104,BQ021,schema drift,Warning,Medium,no unapproved column additions or type changes,98.2,Analytics
+QC0115,BQ023,accepted values,Warning,Medium,controlled fields match approved domain values,100,Domain Ops
+QC0117,BQ024,completeness,Warning,Medium,required fields are at least 98 percent populated,100,BI COE
+QC0120,BQ024,accepted values,Warning,Medium,controlled fields match approved domain values,98.7,BI COE
+QC0123,BQ025,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,92.9,Domain Ops
+QC0129,BQ026,schema drift,Warning,Medium,no unapproved column additions or type changes,83.3,Analytics
+QC0140,BQ028,accepted values,Warning,Medium,controlled fields match approved domain values,100,Analytics
+QC0146,BQ030,freshness,Warning,Medium,loaded within 8 hours,91.8,Data Platform
+QC0152,BQ031,completeness,Warning,Medium,required fields are at least 98 percent populated,100,Domain Ops
+QC0153,BQ031,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,92.0,Domain Ops
+QC0155,BQ031,accepted values,Warning,Medium,controlled fields match approved domain values,98.1,Domain Ops
+QC0163,BQ033,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,75.1,BI COE
+QC0168,BQ034,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,100,Data Platform
+QC0172,BQ035,completeness,Warning,Medium,required fields are at least 98 percent populated,92.0,Analytics
+QC0203,BQ041,uniqueness,Warning,Medium,business key duplicate rate is below 0.5 percent,95.1,Domain Ops
+QC0204,BQ041,schema drift,Warning,Medium,no unapproved column additions or type changes,75.9,Domain Ops
+QC0205,BQ041,accepted values,Warning,Medium,controlled fields match approved domain values,81.1,Domain Ops
+QC0220,BQ044,accepted values,Warning,Medium,controlled fields match approved domain values,100,Domain Ops
+QC0222,BQ045,completeness,Warning,Medium,required fields are at least 98 percent populated,98.6,BI COE
+QC0236,BQ048,freshness,Warning,Medium,loaded within 6 hours,91.1,Domain Ops
+QC0003,BQ001,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,81.0,Analytics
+QC0021,BQ005,freshness,Warning,Low,loaded within 4 hours,100,Analytics
+QC0023,BQ005,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,98.0,Analytics
+QC0038,BQ008,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,95.3,Analytics
+QC0039,BQ008,schema drift,Warning,Low,no unapproved column additions or type changes,84.0,Analytics
+QC0042,BQ009,completeness,Warning,Low,required fields are at least 98 percent populated,96.5,BI COE
+QC0043,BQ009,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,84.9,BI COE
+QC0051,BQ011,freshness,Warning,Low,loaded within 2 hours,84.2,Analytics
+QC0052,BQ011,completeness,Warning,Low,required fields are at least 98 percent populated,97.4,Analytics
+QC0061,BQ013,freshness,Warning,Low,loaded within 4 hours,100,Data Platform
+QC0062,BQ013,completeness,Warning,Low,required fields are at least 98 percent populated,95.0,Data Platform
+QC0079,BQ016,schema drift,Warning,Low,no unapproved column additions or type changes,81.5,Domain Ops
+QC0087,BQ018,completeness,Warning,Low,required fields are at least 98 percent populated,85.2,BI COE
+QC0089,BQ018,schema drift,Warning,Low,no unapproved column additions or type changes,95.6,BI COE
+QC0090,BQ018,accepted values,Warning,Low,controlled fields match approved domain values,89.3,BI COE
+QC0096,BQ020,freshness,Warning,Low,loaded within 6 hours,86.0,Data Platform
+QC0100,BQ020,accepted values,Warning,Low,controlled fields match approved domain values,100,Data Platform
+QC0101,BQ021,freshness,Warning,Low,loaded within 4 hours,86.9,Analytics
+QC0110,BQ022,accepted values,Warning,Low,controlled fields match approved domain values,94.6,Analytics
+QC0114,BQ023,schema drift,Warning,Low,no unapproved column additions or type changes,84.2,Domain Ops
+QC0116,BQ024,freshness,Warning,Low,loaded within 6 hours,87.8,BI COE
+QC0128,BQ026,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,91.4,Analytics
+QC0147,BQ030,completeness,Warning,Low,required fields are at least 98 percent populated,98.9,Data Platform
+QC0156,BQ032,freshness,Warning,Low,loaded within 6 hours,99.7,Data Platform
+QC0161,BQ033,freshness,Warning,Low,loaded within 4 hours,96.3,BI COE
+QC0162,BQ033,completeness,Warning,Low,required fields are at least 98 percent populated,90.7,BI COE
+QC0183,BQ037,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,100,Data Platform
+QC0186,BQ038,freshness,Warning,Low,loaded within 8 hours,100,Domain Ops
+QC0201,BQ041,freshness,Warning,Low,loaded within 4 hours,90.9,Domain Ops
+QC0206,BQ042,freshness,Warning,Low,loaded within 12 hours,96.8,Data Platform
+QC0208,BQ042,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,93.0,Data Platform
+QC0209,BQ042,schema drift,Warning,Low,no unapproved column additions or type changes,85.9,Data Platform
+QC0225,BQ045,accepted values,Warning,Low,controlled fields match approved domain values,97.7,BI COE
+QC0226,BQ046,freshness,Warning,Low,loaded within 8 hours,86.6,Domain Ops
+QC0233,BQ047,uniqueness,Warning,Low,business key duplicate rate is below 0.5 percent,98.0,BI COE
+QC0240,BQ048,accepted values,Warning,Low,controlled fields match approved domain values,82.9,Domain Ops
+QC0007,BQ002,completeness,Fail,High,required fields are at least 98 percent populated,94.1,BI COE
+QC0019,BQ004,schema drift,Fail,High,no unapproved column additions or type changes,100,Data Platform
+QC0026,BQ006,freshness,Fail,High,loaded within 8 hours,96.2,Data Platform
+QC0036,BQ008,freshness,Fail,High,loaded within 6 hours,90.2,Analytics
+QC0037,BQ008,completeness,Fail,High,required fields are at least 98 percent populated,89.0,Analytics
+QC0045,BQ009,accepted values,Fail,High,controlled fields match approved domain values,77.4,BI COE
+QC0053,BQ011,uniqueness,Fail,High,business key duplicate rate is below 0.5 percent,100,Analytics
+QC0056,BQ012,freshness,Fail,High,loaded within 6 hours,97.4,Analytics
+QC0057,BQ012,completeness,Fail,High,required fields are at least 98 percent populated,91.7,Analytics
+QC0058,BQ012,uniqueness,Fail,High,business key duplicate rate is below 0.5 percent,89.3,Analytics
+QC0069,BQ014,schema drift,Fail,High,no unapproved column additions or type changes,99.4,Data Platform
+QC0073,BQ015,uniqueness,Fail,High,business key duplicate rate is below 0.5 percent,97.4,BI COE
+QC0081,BQ017,freshness,Fail,High,loaded within 4 hours,81.8,Analytics
+QC0095,BQ019,accepted values,Fail,High,controlled fields match approved domain values,100,BI COE
+QC0106,BQ022,freshness,Fail,High,loaded within 8 hours,92.5,Analytics
+QC0131,BQ027,freshness,Fail,High,loaded within 2 hours,96.3,Data Platform
+QC0135,BQ027,accepted values,Fail,High,controlled fields match approved domain values,100,Data Platform
+QC0136,BQ028,freshness,Fail,High,loaded within 6 hours,92.7,Analytics
+QC0138,BQ028,uniqueness,Fail,High,business key duplicate rate is below 0.5 percent,85.0,Analytics
+QC0169,BQ034,schema drift,Fail,High,no unapproved column additions or type changes,96.9,Data Platform
+QC0181,BQ037,freshness,Fail,High,loaded within 4 hours,100,Data Platform
+QC0182,BQ037,completeness,Fail,High,required fields are at least 98 percent populated,100,Data Platform
+QC0188,BQ038,uniqueness,Fail,High,business key duplicate rate is below 0.5 percent,73.2,Domain Ops
+QC0194,BQ039,schema drift,Fail,High,no unapproved column additions or type changes,90.5,Analytics
+QC0197,BQ040,completeness,Fail,High,required fields are at least 98 percent populated,90.4,BI COE
+QC0199,BQ040,schema drift,Fail,High,no unapproved column additions or type changes,73.2,BI COE
+QC0200,BQ040,accepted values,Fail,High,controlled fields match approved domain values,100,BI COE
+QC0202,BQ041,completeness,Fail,High,required fields are at least 98 percent populated,91.6,Domain Ops

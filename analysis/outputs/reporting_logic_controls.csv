@@ -1,0 +1,111 @@
+report_id,report_name,bi_tool,audience,asset_id,metric_name,definition_status,validation_status,refresh_cadence,control_action
+RPT0008,Revenue Operations Net revenue Review,Power BI,Finance,BQ004,Net revenue,Approved,Blocked,Weekly,Block certification
+RPT0013,Revenue Operations Net revenue Review,Looker,Operations,BQ006,Net revenue,Missing,Blocked,Weekly,Block certification
+RPT0015,Revenue Operations Case resolution time Review,Power BI,Product,BQ007,Case resolution time,Needs revision,Blocked,Hourly,Block certification
+RPT0020,Customer Experience Customer retention Review,Power BI,Product,BQ009,Customer retention,Missing,Blocked,Weekly,Block certification
+RPT0028,Customer Experience Customer retention Review,Looker,Product,BQ012,Customer retention,Missing,Blocked,Daily,Block certification
+RPT0030,Customer Experience Customer retention Review,Tableau,Operations,BQ013,Customer retention,Needs revision,Blocked,Daily,Block certification
+RPT0033,Customer Experience Pipeline coverage Review,Tableau,Operations,BQ014,Pipeline coverage,Approved,Blocked,Daily,Block certification
+RPT0035,Customer Experience Case resolution time Review,Looker,Finance,BQ015,Case resolution time,Needs revision,Blocked,Daily,Block certification
+RPT0036,Customer Experience Active product usage Review,Looker,Product,BQ016,Active product usage,Needs revision,Blocked,Daily,Block certification
+RPT0040,Finance Active product usage Review,Tableau,Operations,BQ017,Active product usage,Needs revision,Blocked,Weekly,Block certification
+RPT0042,Finance Case resolution time Review,Looker,Executive,BQ019,Case resolution time,Needs revision,Blocked,Daily,Block certification
+RPT0047,Finance Active product usage Review,Looker,Operations,BQ022,Active product usage,Needs revision,Blocked,Weekly,Block certification
+RPT0049,Finance Pipeline coverage Review,Tableau,Product,BQ023,Pipeline coverage,Missing,Blocked,Hourly,Block certification
+RPT0057,Marketing Order cycle time Review,Power BI,Operations,BQ025,Order cycle time,Missing,Blocked,Daily,Block certification
+RPT0059,Marketing Net revenue Review,Power BI,Product,BQ026,Net revenue,Needs revision,Blocked,Weekly,Block certification
+RPT0060,Marketing Customer retention Review,Tableau,Product,BQ027,Customer retention,Needs revision,Blocked,Hourly,Block certification
+RPT0065,Marketing Order cycle time Review,Power BI,Executive,BQ028,Order cycle time,Needs revision,Blocked,Daily,Block certification
+RPT0067,Marketing Pipeline coverage Review,Tableau,Executive,BQ028,Pipeline coverage,Approved,Blocked,Hourly,Block certification
+RPT0071,Marketing Pipeline coverage Review,Tableau,Product,BQ030,Pipeline coverage,Approved,Blocked,Hourly,Block certification
+RPT0073,Marketing Active product usage Review,Power BI,Sales,BQ032,Active product usage,Needs revision,Blocked,Hourly,Block certification
+RPT0075,Marketing Net revenue Review,Power BI,Operations,BQ032,Net revenue,Missing,Blocked,Weekly,Block certification
+RPT0077,Product Analytics Customer retention Review,Looker,Executive,BQ034,Customer retention,Missing,Blocked,Weekly,Block certification
+RPT0078,Product Analytics Active product usage Review,Looker,Executive,BQ034,Active product usage,Approved,Blocked,Weekly,Block certification
+RPT0079,Product Analytics Case resolution time Review,Looker,Product,BQ035,Case resolution time,Needs revision,Blocked,Weekly,Block certification
+RPT0080,Product Analytics Net revenue Review,Looker,Sales,BQ035,Net revenue,Approved,Blocked,Daily,Block certification
+RPT0081,Product Analytics Pipeline coverage Review,Power BI,Finance,BQ035,Pipeline coverage,Missing,Blocked,Weekly,Block certification
+RPT0082,Product Analytics Order cycle time Review,Looker,Sales,BQ036,Order cycle time,Missing,Blocked,Hourly,Block certification
+RPT0085,Product Analytics Case resolution time Review,Looker,Operations,BQ036,Case resolution time,Approved,Blocked,Hourly,Block certification
+RPT0087,Product Analytics Net revenue Review,Looker,Product,BQ038,Net revenue,Approved,Blocked,Daily,Block certification
+RPT0090,Product Analytics Net revenue Review,Looker,Finance,BQ038,Net revenue,Approved,Blocked,Hourly,Block certification
+RPT0096,Supply Chain Customer retention Review,Looker,Finance,BQ041,Customer retention,Missing,Blocked,Daily,Block certification
+RPT0099,Supply Chain Case resolution time Review,Looker,Sales,BQ042,Case resolution time,Missing,Blocked,Weekly,Block certification
+RPT0100,Supply Chain Pipeline coverage Review,Tableau,Operations,BQ043,Pipeline coverage,Missing,Blocked,Hourly,Block certification
+RPT0103,Supply Chain Order cycle time Review,Power BI,Executive,BQ046,Order cycle time,Needs revision,Blocked,Hourly,Block certification
+RPT0107,Supply Chain Net revenue Review,Tableau,Product,BQ047,Net revenue,Missing,Blocked,Weekly,Block certification
+RPT0002,Revenue Operations Case resolution time Review,Looker,Sales,BQ001,Case resolution time,Approved,Needs SME review,Daily,Monitor
+RPT0003,Revenue Operations Order cycle time Review,Tableau,Product,BQ002,Order cycle time,Approved,Validated,Daily,Monitor
+RPT0010,Revenue Operations Order cycle time Review,Tableau,Sales,BQ005,Order cycle time,Approved,Needs SME review,Hourly,Monitor
+RPT0019,Customer Experience Net revenue Review,Tableau,Executive,BQ009,Net revenue,Approved,Needs SME review,Weekly,Monitor
+RPT0022,Customer Experience Active product usage Review,Tableau,Executive,BQ009,Active product usage,Approved,Validated,Weekly,Monitor
+RPT0026,Customer Experience Case resolution time Review,Power BI,Operations,BQ011,Case resolution time,Approved,Validated,Daily,Monitor
+RPT0039,Customer Experience Net revenue Review,Power BI,Finance,BQ016,Net revenue,Approved,Validated,Weekly,Monitor
+RPT0041,Finance Order cycle time Review,Tableau,Executive,BQ018,Order cycle time,Approved,Needs SME review,Hourly,Monitor
+RPT0046,Finance Pipeline coverage Review,Looker,Operations,BQ022,Pipeline coverage,Approved,Needs SME review,Hourly,Monitor
+RPT0050,Finance Customer retention Review,Tableau,Product,BQ023,Customer retention,Approved,Validated,Weekly,Monitor
+RPT0051,Finance Active product usage Review,Tableau,Executive,BQ023,Active product usage,Approved,Needs SME review,Daily,Monitor
+RPT0055,Marketing Pipeline coverage Review,Tableau,Operations,BQ025,Pipeline coverage,Approved,Validated,Daily,Monitor
+RPT0066,Marketing Net revenue Review,Tableau,Executive,BQ028,Net revenue,Approved,Needs SME review,Daily,Monitor
+RPT0072,Marketing Active product usage Review,Power BI,Finance,BQ031,Active product usage,Approved,Validated,Daily,Monitor
+RPT0076,Product Analytics Net revenue Review,Power BI,Sales,BQ033,Net revenue,Approved,Needs SME review,Hourly,Monitor
+RPT0091,Product Analytics Active product usage Review,Looker,Operations,BQ039,Active product usage,Approved,Validated,Daily,Monitor
+RPT0093,Product Analytics Net revenue Review,Looker,Executive,BQ040,Net revenue,Approved,Validated,Weekly,Monitor
+RPT0097,Supply Chain Customer retention Review,Power BI,Product,BQ042,Customer retention,Approved,Needs SME review,Weekly,Monitor
+RPT0109,Supply Chain Net revenue Review,Tableau,Finance,BQ048,Net revenue,Approved,Needs SME review,Daily,Monitor
+RPT0001,Revenue Operations Order cycle time Review,Power BI,Executive,BQ001,Order cycle time,Needs revision,Validated,Hourly,SME review
+RPT0004,Revenue Operations Active product usage Review,Power BI,Product,BQ002,Active product usage,Needs revision,Validated,Hourly,SME review
+RPT0005,Revenue Operations Pipeline coverage Review,Power BI,Executive,BQ002,Pipeline coverage,Missing,Validated,Hourly,SME review
+RPT0006,Revenue Operations Net revenue Review,Power BI,Operations,BQ003,Net revenue,Needs revision,Validated,Daily,SME review
+RPT0007,Revenue Operations Active product usage Review,Tableau,Product,BQ004,Active product usage,Missing,Needs SME review,Weekly,SME review
+RPT0009,Revenue Operations Pipeline coverage Review,Looker,Product,BQ004,Pipeline coverage,Missing,Validated,Daily,SME review
+RPT0011,Revenue Operations Active product usage Review,Looker,Executive,BQ005,Active product usage,Missing,Needs SME review,Daily,SME review
+RPT0012,Revenue Operations Pipeline coverage Review,Looker,Product,BQ005,Pipeline coverage,Needs revision,Validated,Weekly,SME review
+RPT0014,Revenue Operations Pipeline coverage Review,Looker,Product,BQ006,Pipeline coverage,Missing,Validated,Daily,SME review
+RPT0016,Revenue Operations Case resolution time Review,Power BI,Sales,BQ008,Case resolution time,Needs revision,Needs SME review,Hourly,SME review
+RPT0017,Revenue Operations Customer retention Review,Looker,Operations,BQ008,Customer retention,Needs revision,Needs SME review,Daily,SME review
+RPT0018,Revenue Operations Order cycle time Review,Looker,Product,BQ008,Order cycle time,Missing,Validated,Hourly,SME review
+RPT0021,Customer Experience Active product usage Review,Looker,Sales,BQ009,Active product usage,Needs revision,Needs SME review,Weekly,SME review
+RPT0023,Customer Experience Order cycle time Review,Power BI,Operations,BQ010,Order cycle time,Needs revision,Needs SME review,Weekly,SME review
+RPT0024,Customer Experience Order cycle time Review,Looker,Product,BQ010,Order cycle time,Needs revision,Needs SME review,Hourly,SME review
+RPT0025,Customer Experience Pipeline coverage Review,Power BI,Sales,BQ010,Pipeline coverage,Missing,Needs SME review,Weekly,SME review
+RPT0027,Customer Experience Case resolution time Review,Power BI,Operations,BQ011,Case resolution time,Missing,Validated,Hourly,SME review
+RPT0029,Customer Experience Net revenue Review,Power BI,Executive,BQ013,Net revenue,Needs revision,Validated,Daily,SME review
+RPT0031,Customer Experience Order cycle time Review,Tableau,Sales,BQ013,Order cycle time,Needs revision,Validated,Weekly,SME review
+RPT0032,Customer Experience Active product usage Review,Looker,Finance,BQ013,Active product usage,Missing,Validated,Daily,SME review
+RPT0034,Customer Experience Order cycle time Review,Tableau,Executive,BQ015,Order cycle time,Missing,Validated,Weekly,SME review
+RPT0037,Customer Experience Customer retention Review,Looker,Operations,BQ016,Customer retention,Missing,Validated,Weekly,SME review
+RPT0038,Customer Experience Active product usage Review,Power BI,Finance,BQ016,Active product usage,Missing,Validated,Weekly,SME review
+RPT0043,Finance Order cycle time Review,Looker,Product,BQ020,Order cycle time,Needs revision,Validated,Weekly,SME review
+RPT0044,Finance Net revenue Review,Looker,Sales,BQ021,Net revenue,Missing,Needs SME review,Daily,SME review
+RPT0045,Finance Customer retention Review,Looker,Product,BQ022,Customer retention,Needs revision,Needs SME review,Hourly,SME review
+RPT0048,Finance Customer retention Review,Power BI,Sales,BQ022,Customer retention,Needs revision,Needs SME review,Daily,SME review
+RPT0052,Finance Customer retention Review,Looker,Operations,BQ023,Customer retention,Missing,Needs SME review,Weekly,SME review
+RPT0053,Finance Case resolution time Review,Tableau,Sales,BQ024,Case resolution time,Missing,Needs SME review,Hourly,SME review
+RPT0054,Finance Pipeline coverage Review,Tableau,Executive,BQ024,Pipeline coverage,Missing,Validated,Weekly,SME review
+RPT0056,Marketing Order cycle time Review,Tableau,Finance,BQ025,Order cycle time,Missing,Needs SME review,Weekly,SME review
+RPT0058,Marketing Order cycle time Review,Power BI,Executive,BQ026,Order cycle time,Missing,Validated,Hourly,SME review
+RPT0061,Marketing Pipeline coverage Review,Looker,Sales,BQ027,Pipeline coverage,Needs revision,Needs SME review,Daily,SME review
+RPT0062,Marketing Case resolution time Review,Looker,Executive,BQ027,Case resolution time,Needs revision,Needs SME review,Hourly,SME review
+RPT0063,Marketing Case resolution time Review,Power BI,Product,BQ027,Case resolution time,Missing,Validated,Hourly,SME review
+RPT0064,Marketing Case resolution time Review,Tableau,Operations,BQ028,Case resolution time,Needs revision,Validated,Weekly,SME review
+RPT0068,Marketing Active product usage Review,Power BI,Product,BQ029,Active product usage,Needs revision,Needs SME review,Hourly,SME review
+RPT0069,Marketing Case resolution time Review,Power BI,Product,BQ029,Case resolution time,Missing,Validated,Weekly,SME review
+RPT0070,Marketing Case resolution time Review,Power BI,Operations,BQ029,Case resolution time,Needs revision,Needs SME review,Daily,SME review
+RPT0074,Marketing Customer retention Review,Looker,Executive,BQ032,Customer retention,Needs revision,Validated,Daily,SME review
+RPT0083,Product Analytics Order cycle time Review,Looker,Executive,BQ036,Order cycle time,Needs revision,Validated,Weekly,SME review
+RPT0084,Product Analytics Pipeline coverage Review,Looker,Finance,BQ036,Pipeline coverage,Missing,Needs SME review,Weekly,SME review
+RPT0086,Product Analytics Case resolution time Review,Tableau,Sales,BQ037,Case resolution time,Needs revision,Validated,Hourly,SME review
+RPT0088,Product Analytics Pipeline coverage Review,Power BI,Executive,BQ038,Pipeline coverage,Missing,Validated,Weekly,SME review
+RPT0089,Product Analytics Active product usage Review,Looker,Executive,BQ038,Active product usage,Missing,Needs SME review,Weekly,SME review
+RPT0092,Product Analytics Case resolution time Review,Tableau,Product,BQ039,Case resolution time,Missing,Needs SME review,Daily,SME review
+RPT0094,Product Analytics Pipeline coverage Review,Looker,Executive,BQ040,Pipeline coverage,Needs revision,Needs SME review,Weekly,SME review
+RPT0095,Supply Chain Customer retention Review,Power BI,Operations,BQ041,Customer retention,Needs revision,Needs SME review,Hourly,SME review
+RPT0098,Supply Chain Pipeline coverage Review,Tableau,Operations,BQ042,Pipeline coverage,Missing,Needs SME review,Daily,SME review
+RPT0101,Supply Chain Net revenue Review,Looker,Operations,BQ044,Net revenue,Needs revision,Validated,Weekly,SME review
+RPT0102,Supply Chain Order cycle time Review,Tableau,Operations,BQ045,Order cycle time,Needs revision,Needs SME review,Hourly,SME review
+RPT0104,Supply Chain Order cycle time Review,Looker,Executive,BQ046,Order cycle time,Missing,Validated,Hourly,SME review
+RPT0105,Supply Chain Case resolution time Review,Power BI,Sales,BQ046,Case resolution time,Missing,Validated,Daily,SME review
+RPT0106,Supply Chain Customer retention Review,Power BI,Finance,BQ047,Customer retention,Missing,Needs SME review,Hourly,SME review
+RPT0108,Supply Chain Customer retention Review,Tableau,Finance,BQ047,Customer retention,Needs revision,Needs SME review,Daily,SME review
+RPT0110,Supply Chain Order cycle time Review,Looker,Executive,BQ048,Order cycle time,Missing,Needs SME review,Weekly,SME review

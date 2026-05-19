@@ -1,0 +1,145 @@
+asset_id,upstream_system,pipeline_stage,dependency_tier,transform_logic,lineage_confidence_pct,owner
+BQ001,Salesforce,raw ingest,Secondary,standardize business keys and reporting dates,84.5,Analytics
+BQ001,Salesforce,standardized model,Secondary,apply metric logic for BI semantic layer,87.0,Analytics
+BQ001,Salesforce,curated mart,Primary,join reference dimensions and filter invalid records,85.8,Analytics
+BQ002,Salesforce,raw ingest,Reference,join reference dimensions and filter invalid records,81.5,BI COE
+BQ002,Salesforce,standardized model,Reference,join reference dimensions and filter invalid records,83.5,BI COE
+BQ002,Salesforce,curated mart,Reference,apply metric logic for BI semantic layer,100,BI COE
+BQ003,Salesforce,raw ingest,Secondary,join reference dimensions and filter invalid records,78.0,Data Platform
+BQ003,Salesforce,standardized model,Primary,deduplicate by source key and latest update timestamp,87.7,Data Platform
+BQ003,Salesforce,curated mart,Secondary,join reference dimensions and filter invalid records,85.6,Data Platform
+BQ004,Salesforce,raw ingest,Reference,apply metric logic for BI semantic layer,89.2,Data Platform
+BQ004,Salesforce,standardized model,Reference,apply metric logic for BI semantic layer,82.0,Data Platform
+BQ004,Salesforce,curated mart,Primary,apply metric logic for BI semantic layer,74.7,Data Platform
+BQ005,Salesforce,raw ingest,Primary,standardize business keys and reporting dates,91.5,Analytics
+BQ005,Salesforce,standardized model,Primary,join reference dimensions and filter invalid records,100,Analytics
+BQ005,Salesforce,curated mart,Secondary,join reference dimensions and filter invalid records,100,Analytics
+BQ006,Salesforce,raw ingest,Secondary,deduplicate by source key and latest update timestamp,96.6,Data Platform
+BQ006,Salesforce,standardized model,Reference,apply metric logic for BI semantic layer,78.9,Data Platform
+BQ006,Salesforce,curated mart,Primary,standardize business keys and reporting dates,92.6,Data Platform
+BQ007,Salesforce,raw ingest,Primary,join reference dimensions and filter invalid records,63.7,Data Platform
+BQ007,Salesforce,standardized model,Primary,apply metric logic for BI semantic layer,53.6,Data Platform
+BQ007,Salesforce,curated mart,Secondary,join reference dimensions and filter invalid records,56.1,Data Platform
+BQ008,Salesforce,raw ingest,Primary,apply metric logic for BI semantic layer,83.9,Analytics
+BQ008,Salesforce,standardized model,Primary,apply metric logic for BI semantic layer,93.0,Analytics
+BQ008,Salesforce,curated mart,Primary,join reference dimensions and filter invalid records,97.1,Analytics
+BQ009,Zendesk,raw ingest,Secondary,standardize business keys and reporting dates,84.8,BI COE
+BQ009,Zendesk,standardized model,Secondary,standardize business keys and reporting dates,68.7,BI COE
+BQ009,Zendesk,curated mart,Primary,apply metric logic for BI semantic layer,84.6,BI COE
+BQ010,Zendesk,raw ingest,Reference,deduplicate by source key and latest update timestamp,73.9,Data Platform
+BQ010,Zendesk,standardized model,Reference,apply metric logic for BI semantic layer,55.5,Data Platform
+BQ010,Zendesk,curated mart,Primary,deduplicate by source key and latest update timestamp,65.4,Data Platform
+BQ011,Zendesk,raw ingest,Secondary,apply metric logic for BI semantic layer,70.5,Analytics
+BQ011,Zendesk,standardized model,Reference,apply metric logic for BI semantic layer,73.6,Analytics
+BQ011,Zendesk,curated mart,Secondary,join reference dimensions and filter invalid records,64.9,Analytics
+BQ012,Zendesk,raw ingest,Reference,standardize business keys and reporting dates,78.5,Analytics
+BQ012,Zendesk,standardized model,Primary,join reference dimensions and filter invalid records,89.3,Analytics
+BQ012,Zendesk,curated mart,Reference,apply metric logic for BI semantic layer,77.6,Analytics
+BQ013,Zendesk,raw ingest,Primary,standardize business keys and reporting dates,40.6,Data Platform
+BQ013,Zendesk,standardized model,Primary,join reference dimensions and filter invalid records,59.9,Data Platform
+BQ013,Zendesk,curated mart,Secondary,deduplicate by source key and latest update timestamp,42.8,Data Platform
+BQ014,Zendesk,raw ingest,Primary,apply metric logic for BI semantic layer,78.8,Data Platform
+BQ014,Zendesk,standardized model,Primary,join reference dimensions and filter invalid records,73.2,Data Platform
+BQ014,Zendesk,curated mart,Reference,deduplicate by source key and latest update timestamp,72.3,Data Platform
+BQ015,Zendesk,raw ingest,Secondary,apply metric logic for BI semantic layer,65.6,BI COE
+BQ015,Zendesk,standardized model,Primary,standardize business keys and reporting dates,85.4,BI COE
+BQ015,Zendesk,curated mart,Primary,apply metric logic for BI semantic layer,87.8,BI COE
+BQ016,Zendesk,raw ingest,Reference,standardize business keys and reporting dates,78.4,Domain Ops
+BQ016,Zendesk,standardized model,Secondary,deduplicate by source key and latest update timestamp,93.6,Domain Ops
+BQ016,Zendesk,curated mart,Secondary,deduplicate by source key and latest update timestamp,85.4,Domain Ops
+BQ017,ERP,raw ingest,Primary,apply metric logic for BI semantic layer,100,Analytics
+BQ017,ERP,standardized model,Reference,deduplicate by source key and latest update timestamp,92.9,Analytics
+BQ017,ERP,curated mart,Primary,join reference dimensions and filter invalid records,97.7,Analytics
+BQ018,ERP,raw ingest,Reference,standardize business keys and reporting dates,68.4,BI COE
+BQ018,ERP,standardized model,Reference,join reference dimensions and filter invalid records,55.6,BI COE
+BQ018,ERP,curated mart,Primary,standardize business keys and reporting dates,52.3,BI COE
+BQ019,ERP,raw ingest,Secondary,standardize business keys and reporting dates,69.4,BI COE
+BQ019,ERP,standardized model,Secondary,deduplicate by source key and latest update timestamp,85.8,BI COE
+BQ019,ERP,curated mart,Reference,join reference dimensions and filter invalid records,80.3,BI COE
+BQ020,ERP,raw ingest,Secondary,join reference dimensions and filter invalid records,74.4,Data Platform
+BQ020,ERP,standardized model,Secondary,apply metric logic for BI semantic layer,58.2,Data Platform
+BQ020,ERP,curated mart,Primary,join reference dimensions and filter invalid records,72.4,Data Platform
+BQ021,ERP,raw ingest,Primary,join reference dimensions and filter invalid records,84.7,Analytics
+BQ021,ERP,standardized model,Primary,join reference dimensions and filter invalid records,99.7,Analytics
+BQ021,ERP,curated mart,Secondary,apply metric logic for BI semantic layer,84.9,Analytics
+BQ022,ERP,raw ingest,Primary,deduplicate by source key and latest update timestamp,100,Analytics
+BQ022,ERP,standardized model,Secondary,standardize business keys and reporting dates,86.1,Analytics
+BQ022,ERP,curated mart,Reference,join reference dimensions and filter invalid records,89.0,Analytics
+BQ023,ERP,raw ingest,Reference,deduplicate by source key and latest update timestamp,76.2,Domain Ops
+BQ023,ERP,standardized model,Primary,deduplicate by source key and latest update timestamp,75.1,Domain Ops
+BQ023,ERP,curated mart,Secondary,join reference dimensions and filter invalid records,75.9,Domain Ops
+BQ024,ERP,raw ingest,Primary,apply metric logic for BI semantic layer,100,BI COE
+BQ024,ERP,standardized model,Primary,apply metric logic for BI semantic layer,99.0,BI COE
+BQ024,ERP,curated mart,Secondary,apply metric logic for BI semantic layer,93.7,BI COE
+BQ025,Ad platforms,raw ingest,Primary,join reference dimensions and filter invalid records,68.1,Domain Ops
+BQ025,Ad platforms,standardized model,Reference,deduplicate by source key and latest update timestamp,81.4,Domain Ops
+BQ025,Ad platforms,curated mart,Secondary,standardize business keys and reporting dates,83.6,Domain Ops
+BQ026,Ad platforms,raw ingest,Primary,join reference dimensions and filter invalid records,56.3,Analytics
+BQ026,Ad platforms,standardized model,Secondary,join reference dimensions and filter invalid records,80.1,Analytics
+BQ026,Ad platforms,curated mart,Secondary,deduplicate by source key and latest update timestamp,63.3,Analytics
+BQ027,Ad platforms,raw ingest,Primary,join reference dimensions and filter invalid records,67.3,Data Platform
+BQ027,Ad platforms,standardized model,Secondary,standardize business keys and reporting dates,68.8,Data Platform
+BQ027,Ad platforms,curated mart,Secondary,deduplicate by source key and latest update timestamp,77.4,Data Platform
+BQ028,Ad platforms,raw ingest,Reference,join reference dimensions and filter invalid records,74.2,Analytics
+BQ028,Ad platforms,standardized model,Reference,join reference dimensions and filter invalid records,73.8,Analytics
+BQ028,Ad platforms,curated mart,Primary,deduplicate by source key and latest update timestamp,68.7,Analytics
+BQ029,Ad platforms,raw ingest,Secondary,standardize business keys and reporting dates,99.0,BI COE
+BQ029,Ad platforms,standardized model,Reference,join reference dimensions and filter invalid records,100,BI COE
+BQ029,Ad platforms,curated mart,Primary,deduplicate by source key and latest update timestamp,100,BI COE
+BQ030,Ad platforms,raw ingest,Reference,standardize business keys and reporting dates,74.7,Data Platform
+BQ030,Ad platforms,standardized model,Reference,deduplicate by source key and latest update timestamp,77.6,Data Platform
+BQ030,Ad platforms,curated mart,Reference,join reference dimensions and filter invalid records,88.3,Data Platform
+BQ031,Ad platforms,raw ingest,Secondary,deduplicate by source key and latest update timestamp,76.1,Domain Ops
+BQ031,Ad platforms,standardized model,Reference,standardize business keys and reporting dates,97.5,Domain Ops
+BQ031,Ad platforms,curated mart,Reference,standardize business keys and reporting dates,80.0,Domain Ops
+BQ032,Ad platforms,raw ingest,Primary,apply metric logic for BI semantic layer,80.4,Data Platform
+BQ032,Ad platforms,standardized model,Primary,join reference dimensions and filter invalid records,68.8,Data Platform
+BQ032,Ad platforms,curated mart,Reference,join reference dimensions and filter invalid records,63.7,Data Platform
+BQ033,Event stream,raw ingest,Reference,apply metric logic for BI semantic layer,81.3,BI COE
+BQ033,Event stream,standardized model,Reference,apply metric logic for BI semantic layer,84.3,BI COE
+BQ033,Event stream,curated mart,Reference,deduplicate by source key and latest update timestamp,95.8,BI COE
+BQ034,Event stream,raw ingest,Primary,deduplicate by source key and latest update timestamp,75.7,Data Platform
+BQ034,Event stream,standardized model,Primary,join reference dimensions and filter invalid records,97.3,Data Platform
+BQ034,Event stream,curated mart,Primary,standardize business keys and reporting dates,91.5,Data Platform
+BQ035,Event stream,raw ingest,Reference,apply metric logic for BI semantic layer,92.8,Analytics
+BQ035,Event stream,standardized model,Secondary,deduplicate by source key and latest update timestamp,92.2,Analytics
+BQ035,Event stream,curated mart,Primary,deduplicate by source key and latest update timestamp,100,Analytics
+BQ036,Event stream,raw ingest,Reference,join reference dimensions and filter invalid records,94.3,Analytics
+BQ036,Event stream,standardized model,Reference,standardize business keys and reporting dates,80.3,Analytics
+BQ036,Event stream,curated mart,Primary,deduplicate by source key and latest update timestamp,82.1,Analytics
+BQ037,Event stream,raw ingest,Primary,standardize business keys and reporting dates,97.6,Data Platform
+BQ037,Event stream,standardized model,Secondary,apply metric logic for BI semantic layer,88.6,Data Platform
+BQ037,Event stream,curated mart,Primary,apply metric logic for BI semantic layer,78.6,Data Platform
+BQ038,Event stream,raw ingest,Secondary,deduplicate by source key and latest update timestamp,86.9,Domain Ops
+BQ038,Event stream,standardized model,Reference,join reference dimensions and filter invalid records,65.8,Domain Ops
+BQ038,Event stream,curated mart,Secondary,standardize business keys and reporting dates,90.0,Domain Ops
+BQ039,Event stream,raw ingest,Primary,join reference dimensions and filter invalid records,100,Analytics
+BQ039,Event stream,standardized model,Secondary,join reference dimensions and filter invalid records,91.8,Analytics
+BQ039,Event stream,curated mart,Secondary,standardize business keys and reporting dates,100,Analytics
+BQ040,Event stream,raw ingest,Primary,apply metric logic for BI semantic layer,94.5,BI COE
+BQ040,Event stream,standardized model,Reference,standardize business keys and reporting dates,83.8,BI COE
+BQ040,Event stream,curated mart,Reference,deduplicate by source key and latest update timestamp,99.5,BI COE
+BQ041,Order management,raw ingest,Secondary,deduplicate by source key and latest update timestamp,57.5,Domain Ops
+BQ041,Order management,standardized model,Primary,standardize business keys and reporting dates,61.2,Domain Ops
+BQ041,Order management,curated mart,Secondary,apply metric logic for BI semantic layer,77.8,Domain Ops
+BQ042,Order management,raw ingest,Reference,apply metric logic for BI semantic layer,47.6,Data Platform
+BQ042,Order management,standardized model,Secondary,join reference dimensions and filter invalid records,58.1,Data Platform
+BQ042,Order management,curated mart,Secondary,standardize business keys and reporting dates,42.7,Data Platform
+BQ043,Order management,raw ingest,Primary,apply metric logic for BI semantic layer,100,BI COE
+BQ043,Order management,standardized model,Secondary,join reference dimensions and filter invalid records,100,BI COE
+BQ043,Order management,curated mart,Primary,deduplicate by source key and latest update timestamp,100,BI COE
+BQ044,Order management,raw ingest,Primary,deduplicate by source key and latest update timestamp,78.7,Domain Ops
+BQ044,Order management,standardized model,Primary,deduplicate by source key and latest update timestamp,74.9,Domain Ops
+BQ044,Order management,curated mart,Reference,deduplicate by source key and latest update timestamp,78.1,Domain Ops
+BQ045,Order management,raw ingest,Secondary,apply metric logic for BI semantic layer,77.8,BI COE
+BQ045,Order management,standardized model,Reference,deduplicate by source key and latest update timestamp,63.5,BI COE
+BQ045,Order management,curated mart,Primary,join reference dimensions and filter invalid records,73.8,BI COE
+BQ046,Order management,raw ingest,Secondary,deduplicate by source key and latest update timestamp,99.9,Domain Ops
+BQ046,Order management,standardized model,Reference,deduplicate by source key and latest update timestamp,98.3,Domain Ops
+BQ046,Order management,curated mart,Primary,apply metric logic for BI semantic layer,100,Domain Ops
+BQ047,Order management,raw ingest,Primary,apply metric logic for BI semantic layer,95.5,BI COE
+BQ047,Order management,standardized model,Reference,apply metric logic for BI semantic layer,100,BI COE
+BQ047,Order management,curated mart,Reference,standardize business keys and reporting dates,95.1,BI COE
+BQ048,Order management,raw ingest,Secondary,join reference dimensions and filter invalid records,98.0,Domain Ops
+BQ048,Order management,standardized model,Primary,apply metric logic for BI semantic layer,85.7,Domain Ops
+BQ048,Order management,curated mart,Reference,standardize business keys and reporting dates,100,Domain Ops

@@ -1,0 +1,44 @@
+asset_id,full_table_name,missing_definitions,definitions_needing_revision,source_systems,recommended_owner,documentation_priority
+BQ005,analytics-prod.crm_curated.support_case_fact,2,3,Salesforce,BI COE,Medium
+BQ006,analytics-prod.crm_curated.invoice_line_items,2,0,Salesforce,Platform Steward,Medium
+BQ008,analytics-prod.crm_curated.executive_kpi_mart,2,2,Salesforce,Revenue Analytics,Medium
+BQ013,analytics-prod.cx_curated.support_case_fact,2,1,Zendesk,BI COE,Medium
+BQ019,analytics-prod.finance_curated.subscription_events,2,2,ERP,Data Governance,Medium
+BQ021,analytics-prod.finance_curated.support_case_fact,2,0,ERP,Platform Steward,Medium
+BQ022,analytics-prod.finance_curated.invoice_line_items,2,1,ERP,Data Governance,Medium
+BQ026,analytics-prod.marketing_curated.customer_profile_dim,2,1,Ad platforms,Revenue Analytics,Medium
+BQ043,analytics-prod.supply_chain_curated.subscription_events,2,0,Order management,Platform Steward,Medium
+BQ046,analytics-prod.supply_chain_curated.invoice_line_items,2,1,Order management,Data Governance,Medium
+BQ002,analytics-prod.crm_curated.customer_profile_dim,1,2,Salesforce,BI COE,Medium
+BQ003,analytics-prod.crm_curated.subscription_events,1,2,Salesforce,Data Governance,Medium
+BQ004,analytics-prod.crm_curated.campaign_performance_daily,1,0,Salesforce,Platform Steward,Medium
+BQ009,analytics-prod.cx_curated.account_daily_snapshot,1,1,Zendesk,Revenue Analytics,Medium
+BQ011,analytics-prod.cx_curated.subscription_events,1,1,Zendesk,Platform Steward,Medium
+BQ014,analytics-prod.cx_curated.invoice_line_items,1,0,Zendesk,Data Governance,Medium
+BQ016,analytics-prod.cx_curated.executive_kpi_mart,1,2,Zendesk,Revenue Analytics,Medium
+BQ024,analytics-prod.finance_curated.executive_kpi_mart,1,1,ERP,BI COE,Medium
+BQ027,analytics-prod.marketing_curated.subscription_events,1,0,Ad platforms,BI COE,Medium
+BQ031,analytics-prod.marketing_curated.product_usage_events,1,1,Ad platforms,Platform Steward,Medium
+BQ032,analytics-prod.marketing_curated.executive_kpi_mart,1,3,Ad platforms,Revenue Analytics,Medium
+BQ034,analytics-prod.product_curated.customer_profile_dim,1,0,Event stream,Revenue Analytics,Medium
+BQ044,analytics-prod.supply_chain_curated.campaign_performance_daily,1,1,Order management,Revenue Analytics,Medium
+BQ020,analytics-prod.finance_curated.campaign_performance_daily,0,2,ERP,Platform Steward,Medium
+BQ028,analytics-prod.marketing_curated.campaign_performance_daily,0,1,Ad platforms,Platform Steward,Medium
+BQ033,analytics-prod.product_curated.account_daily_snapshot,0,1,Event stream,Platform Steward,Medium
+BQ035,analytics-prod.product_curated.subscription_events,0,1,Event stream,Platform Steward,Medium
+BQ037,analytics-prod.product_curated.support_case_fact,0,1,Event stream,Revenue Analytics,Medium
+BQ041,analytics-prod.supply_chain_curated.account_daily_snapshot,0,2,Order management,Platform Steward,Medium
+BQ042,analytics-prod.supply_chain_curated.customer_profile_dim,0,1,Order management,Platform Steward,Medium
+BQ047,analytics-prod.supply_chain_curated.product_usage_events,0,2,Order management,Revenue Analytics,Medium
+BQ048,analytics-prod.supply_chain_curated.executive_kpi_mart,0,3,Order management,Data Governance,Medium
+BQ015,analytics-prod.cx_curated.product_usage_events,5,1,Zendesk,Data Governance,High
+BQ017,analytics-prod.finance_curated.account_daily_snapshot,5,2,ERP,Platform Steward,High
+BQ025,analytics-prod.marketing_curated.account_daily_snapshot,5,1,Ad platforms,Data Governance,High
+BQ029,analytics-prod.marketing_curated.support_case_fact,5,0,Ad platforms,BI COE,High
+BQ007,analytics-prod.crm_curated.product_usage_events,4,2,Salesforce,Platform Steward,High
+BQ023,analytics-prod.finance_curated.product_usage_events,4,1,ERP,BI COE,High
+BQ001,analytics-prod.crm_curated.account_daily_snapshot,3,1,Salesforce,Data Governance,High
+BQ018,analytics-prod.finance_curated.customer_profile_dim,3,0,ERP,Platform Steward,High
+BQ030,analytics-prod.marketing_curated.invoice_line_items,3,2,Ad platforms,BI COE,High
+BQ038,analytics-prod.product_curated.invoice_line_items,3,2,Event stream,Data Governance,High
+BQ045,analytics-prod.supply_chain_curated.support_case_fact,3,0,Order management,Data Governance,High

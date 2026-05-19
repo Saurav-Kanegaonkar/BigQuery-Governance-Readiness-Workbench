@@ -1,0 +1,111 @@
+report_id,report_name,bi_tool,audience,asset_id,metric_name,reporting_logic_summary,definition_status,refresh_cadence,validation_status,owner
+RPT0001,Revenue Operations Order cycle time Review,Power BI,Executive,BQ001,Order cycle time,rolling 30 day active population with deleted event exclusion,Needs revision,Hourly,Validated,BI COE
+RPT0002,Revenue Operations Case resolution time Review,Looker,Sales,BQ001,Case resolution time,bookings to revenue bridge with credit memo exclusion,Approved,Daily,Needs SME review,BI COE
+RPT0003,Revenue Operations Order cycle time Review,Tableau,Product,BQ002,Order cycle time,rolling 30 day active population with deleted event exclusion,Approved,Daily,Validated,Domain Ops
+RPT0004,Revenue Operations Active product usage Review,Power BI,Product,BQ002,Active product usage,bookings to revenue bridge with credit memo exclusion,Needs revision,Hourly,Validated,Analytics
+RPT0005,Revenue Operations Pipeline coverage Review,Power BI,Executive,BQ002,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Missing,Hourly,Validated,Domain Ops
+RPT0006,Revenue Operations Net revenue Review,Power BI,Operations,BQ003,Net revenue,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Validated,Analytics
+RPT0007,Revenue Operations Active product usage Review,Tableau,Product,BQ004,Active product usage,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Needs SME review,Domain Ops
+RPT0008,Revenue Operations Net revenue Review,Power BI,Finance,BQ004,Net revenue,calendar month aggregation with late-arriving adjustment,Approved,Weekly,Blocked,BI COE
+RPT0009,Revenue Operations Pipeline coverage Review,Looker,Product,BQ004,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Missing,Daily,Validated,Domain Ops
+RPT0010,Revenue Operations Order cycle time Review,Tableau,Sales,BQ005,Order cycle time,bookings to revenue bridge with credit memo exclusion,Approved,Hourly,Needs SME review,BI COE
+RPT0011,Revenue Operations Active product usage Review,Looker,Executive,BQ005,Active product usage,calendar month aggregation with late-arriving adjustment,Missing,Daily,Needs SME review,Domain Ops
+RPT0012,Revenue Operations Pipeline coverage Review,Looker,Product,BQ005,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Needs revision,Weekly,Validated,Analytics
+RPT0013,Revenue Operations Net revenue Review,Looker,Operations,BQ006,Net revenue,case lifecycle duration using closed timestamp and business calendar,Missing,Weekly,Blocked,Domain Ops
+RPT0014,Revenue Operations Pipeline coverage Review,Looker,Product,BQ006,Pipeline coverage,case lifecycle duration using closed timestamp and business calendar,Missing,Daily,Validated,Domain Ops
+RPT0015,Revenue Operations Case resolution time Review,Power BI,Product,BQ007,Case resolution time,calendar month aggregation with late-arriving adjustment,Needs revision,Hourly,Blocked,BI COE
+RPT0016,Revenue Operations Case resolution time Review,Power BI,Sales,BQ008,Case resolution time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Hourly,Needs SME review,Analytics
+RPT0017,Revenue Operations Customer retention Review,Looker,Operations,BQ008,Customer retention,bookings to revenue bridge with credit memo exclusion,Needs revision,Daily,Needs SME review,Domain Ops
+RPT0018,Revenue Operations Order cycle time Review,Looker,Product,BQ008,Order cycle time,calendar month aggregation with late-arriving adjustment,Missing,Hourly,Validated,BI COE
+RPT0019,Customer Experience Net revenue Review,Tableau,Executive,BQ009,Net revenue,rolling 30 day active population with deleted event exclusion,Approved,Weekly,Needs SME review,BI COE
+RPT0020,Customer Experience Customer retention Review,Power BI,Product,BQ009,Customer retention,case lifecycle duration using closed timestamp and business calendar,Missing,Weekly,Blocked,BI COE
+RPT0021,Customer Experience Active product usage Review,Looker,Sales,BQ009,Active product usage,case lifecycle duration using closed timestamp and business calendar,Needs revision,Weekly,Needs SME review,Analytics
+RPT0022,Customer Experience Active product usage Review,Tableau,Executive,BQ009,Active product usage,calendar month aggregation with late-arriving adjustment,Approved,Weekly,Validated,Analytics
+RPT0023,Customer Experience Order cycle time Review,Power BI,Operations,BQ010,Order cycle time,bookings to revenue bridge with credit memo exclusion,Needs revision,Weekly,Needs SME review,Analytics
+RPT0024,Customer Experience Order cycle time Review,Looker,Product,BQ010,Order cycle time,calendar month aggregation with late-arriving adjustment,Needs revision,Hourly,Needs SME review,Analytics
+RPT0025,Customer Experience Pipeline coverage Review,Power BI,Sales,BQ010,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Needs SME review,Analytics
+RPT0026,Customer Experience Case resolution time Review,Power BI,Operations,BQ011,Case resolution time,bookings to revenue bridge with credit memo exclusion,Approved,Daily,Validated,Domain Ops
+RPT0027,Customer Experience Case resolution time Review,Power BI,Operations,BQ011,Case resolution time,case lifecycle duration using closed timestamp and business calendar,Missing,Hourly,Validated,Analytics
+RPT0028,Customer Experience Customer retention Review,Looker,Product,BQ012,Customer retention,bookings to revenue bridge with credit memo exclusion,Missing,Daily,Blocked,Analytics
+RPT0029,Customer Experience Net revenue Review,Power BI,Executive,BQ013,Net revenue,calendar month aggregation with late-arriving adjustment,Needs revision,Daily,Validated,BI COE
+RPT0030,Customer Experience Customer retention Review,Tableau,Operations,BQ013,Customer retention,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Blocked,Domain Ops
+RPT0031,Customer Experience Order cycle time Review,Tableau,Sales,BQ013,Order cycle time,rolling 30 day active population with deleted event exclusion,Needs revision,Weekly,Validated,Analytics
+RPT0032,Customer Experience Active product usage Review,Looker,Finance,BQ013,Active product usage,calendar month aggregation with late-arriving adjustment,Missing,Daily,Validated,Analytics
+RPT0033,Customer Experience Pipeline coverage Review,Tableau,Operations,BQ014,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Approved,Daily,Blocked,Domain Ops
+RPT0034,Customer Experience Order cycle time Review,Tableau,Executive,BQ015,Order cycle time,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Validated,Analytics
+RPT0035,Customer Experience Case resolution time Review,Looker,Finance,BQ015,Case resolution time,rolling 30 day active population with deleted event exclusion,Needs revision,Daily,Blocked,Analytics
+RPT0036,Customer Experience Active product usage Review,Looker,Product,BQ016,Active product usage,calendar month aggregation with late-arriving adjustment,Needs revision,Daily,Blocked,Analytics
+RPT0037,Customer Experience Customer retention Review,Looker,Operations,BQ016,Customer retention,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Validated,Domain Ops
+RPT0038,Customer Experience Active product usage Review,Power BI,Finance,BQ016,Active product usage,bookings to revenue bridge with credit memo exclusion,Missing,Weekly,Validated,BI COE
+RPT0039,Customer Experience Net revenue Review,Power BI,Finance,BQ016,Net revenue,rolling 30 day active population with deleted event exclusion,Approved,Weekly,Validated,Domain Ops
+RPT0040,Finance Active product usage Review,Tableau,Operations,BQ017,Active product usage,bookings to revenue bridge with credit memo exclusion,Needs revision,Weekly,Blocked,Domain Ops
+RPT0041,Finance Order cycle time Review,Tableau,Executive,BQ018,Order cycle time,bookings to revenue bridge with credit memo exclusion,Approved,Hourly,Needs SME review,Analytics
+RPT0042,Finance Case resolution time Review,Looker,Executive,BQ019,Case resolution time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Blocked,BI COE
+RPT0043,Finance Order cycle time Review,Looker,Product,BQ020,Order cycle time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Weekly,Validated,BI COE
+RPT0044,Finance Net revenue Review,Looker,Sales,BQ021,Net revenue,case lifecycle duration using closed timestamp and business calendar,Missing,Daily,Needs SME review,Domain Ops
+RPT0045,Finance Customer retention Review,Looker,Product,BQ022,Customer retention,calendar month aggregation with late-arriving adjustment,Needs revision,Hourly,Needs SME review,BI COE
+RPT0046,Finance Pipeline coverage Review,Looker,Operations,BQ022,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Approved,Hourly,Needs SME review,Analytics
+RPT0047,Finance Active product usage Review,Looker,Operations,BQ022,Active product usage,rolling 30 day active population with deleted event exclusion,Needs revision,Weekly,Blocked,Analytics
+RPT0048,Finance Customer retention Review,Power BI,Sales,BQ022,Customer retention,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Needs SME review,BI COE
+RPT0049,Finance Pipeline coverage Review,Tableau,Product,BQ023,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Missing,Hourly,Blocked,Analytics
+RPT0050,Finance Customer retention Review,Tableau,Product,BQ023,Customer retention,case lifecycle duration using closed timestamp and business calendar,Approved,Weekly,Validated,BI COE
+RPT0051,Finance Active product usage Review,Tableau,Executive,BQ023,Active product usage,rolling 30 day active population with deleted event exclusion,Approved,Daily,Needs SME review,Analytics
+RPT0052,Finance Customer retention Review,Looker,Operations,BQ023,Customer retention,case lifecycle duration using closed timestamp and business calendar,Missing,Weekly,Needs SME review,Domain Ops
+RPT0053,Finance Case resolution time Review,Tableau,Sales,BQ024,Case resolution time,case lifecycle duration using closed timestamp and business calendar,Missing,Hourly,Needs SME review,Analytics
+RPT0054,Finance Pipeline coverage Review,Tableau,Executive,BQ024,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Validated,Domain Ops
+RPT0055,Marketing Pipeline coverage Review,Tableau,Operations,BQ025,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Approved,Daily,Validated,Analytics
+RPT0056,Marketing Order cycle time Review,Tableau,Finance,BQ025,Order cycle time,case lifecycle duration using closed timestamp and business calendar,Missing,Weekly,Needs SME review,Domain Ops
+RPT0057,Marketing Order cycle time Review,Power BI,Operations,BQ025,Order cycle time,calendar month aggregation with late-arriving adjustment,Missing,Daily,Blocked,Domain Ops
+RPT0058,Marketing Order cycle time Review,Power BI,Executive,BQ026,Order cycle time,case lifecycle duration using closed timestamp and business calendar,Missing,Hourly,Validated,BI COE
+RPT0059,Marketing Net revenue Review,Power BI,Product,BQ026,Net revenue,calendar month aggregation with late-arriving adjustment,Needs revision,Weekly,Blocked,Domain Ops
+RPT0060,Marketing Customer retention Review,Tableau,Product,BQ027,Customer retention,rolling 30 day active population with deleted event exclusion,Needs revision,Hourly,Blocked,Analytics
+RPT0061,Marketing Pipeline coverage Review,Looker,Sales,BQ027,Pipeline coverage,bookings to revenue bridge with credit memo exclusion,Needs revision,Daily,Needs SME review,Domain Ops
+RPT0062,Marketing Case resolution time Review,Looker,Executive,BQ027,Case resolution time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Hourly,Needs SME review,Analytics
+RPT0063,Marketing Case resolution time Review,Power BI,Product,BQ027,Case resolution time,rolling 30 day active population with deleted event exclusion,Missing,Hourly,Validated,Analytics
+RPT0064,Marketing Case resolution time Review,Tableau,Operations,BQ028,Case resolution time,rolling 30 day active population with deleted event exclusion,Needs revision,Weekly,Validated,Domain Ops
+RPT0065,Marketing Order cycle time Review,Power BI,Executive,BQ028,Order cycle time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Blocked,Analytics
+RPT0066,Marketing Net revenue Review,Tableau,Executive,BQ028,Net revenue,rolling 30 day active population with deleted event exclusion,Approved,Daily,Needs SME review,Domain Ops
+RPT0067,Marketing Pipeline coverage Review,Tableau,Executive,BQ028,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Approved,Hourly,Blocked,Domain Ops
+RPT0068,Marketing Active product usage Review,Power BI,Product,BQ029,Active product usage,bookings to revenue bridge with credit memo exclusion,Needs revision,Hourly,Needs SME review,Analytics
+RPT0069,Marketing Case resolution time Review,Power BI,Product,BQ029,Case resolution time,rolling 30 day active population with deleted event exclusion,Missing,Weekly,Validated,Domain Ops
+RPT0070,Marketing Case resolution time Review,Power BI,Operations,BQ029,Case resolution time,bookings to revenue bridge with credit memo exclusion,Needs revision,Daily,Needs SME review,BI COE
+RPT0071,Marketing Pipeline coverage Review,Tableau,Product,BQ030,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Approved,Hourly,Blocked,Domain Ops
+RPT0072,Marketing Active product usage Review,Power BI,Finance,BQ031,Active product usage,bookings to revenue bridge with credit memo exclusion,Approved,Daily,Validated,Analytics
+RPT0073,Marketing Active product usage Review,Power BI,Sales,BQ032,Active product usage,rolling 30 day active population with deleted event exclusion,Needs revision,Hourly,Blocked,Domain Ops
+RPT0074,Marketing Customer retention Review,Looker,Executive,BQ032,Customer retention,case lifecycle duration using closed timestamp and business calendar,Needs revision,Daily,Validated,Analytics
+RPT0075,Marketing Net revenue Review,Power BI,Operations,BQ032,Net revenue,bookings to revenue bridge with credit memo exclusion,Missing,Weekly,Blocked,Analytics
+RPT0076,Product Analytics Net revenue Review,Power BI,Sales,BQ033,Net revenue,calendar month aggregation with late-arriving adjustment,Approved,Hourly,Needs SME review,Analytics
+RPT0077,Product Analytics Customer retention Review,Looker,Executive,BQ034,Customer retention,rolling 30 day active population with deleted event exclusion,Missing,Weekly,Blocked,Domain Ops
+RPT0078,Product Analytics Active product usage Review,Looker,Executive,BQ034,Active product usage,bookings to revenue bridge with credit memo exclusion,Approved,Weekly,Blocked,Domain Ops
+RPT0079,Product Analytics Case resolution time Review,Looker,Product,BQ035,Case resolution time,calendar month aggregation with late-arriving adjustment,Needs revision,Weekly,Blocked,Domain Ops
+RPT0080,Product Analytics Net revenue Review,Looker,Sales,BQ035,Net revenue,bookings to revenue bridge with credit memo exclusion,Approved,Daily,Blocked,BI COE
+RPT0081,Product Analytics Pipeline coverage Review,Power BI,Finance,BQ035,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Blocked,BI COE
+RPT0082,Product Analytics Order cycle time Review,Looker,Sales,BQ036,Order cycle time,calendar month aggregation with late-arriving adjustment,Missing,Hourly,Blocked,BI COE
+RPT0083,Product Analytics Order cycle time Review,Looker,Executive,BQ036,Order cycle time,calendar month aggregation with late-arriving adjustment,Needs revision,Weekly,Validated,BI COE
+RPT0084,Product Analytics Pipeline coverage Review,Looker,Finance,BQ036,Pipeline coverage,case lifecycle duration using closed timestamp and business calendar,Missing,Weekly,Needs SME review,Analytics
+RPT0085,Product Analytics Case resolution time Review,Looker,Operations,BQ036,Case resolution time,calendar month aggregation with late-arriving adjustment,Approved,Hourly,Blocked,BI COE
+RPT0086,Product Analytics Case resolution time Review,Tableau,Sales,BQ037,Case resolution time,rolling 30 day active population with deleted event exclusion,Needs revision,Hourly,Validated,Analytics
+RPT0087,Product Analytics Net revenue Review,Looker,Product,BQ038,Net revenue,rolling 30 day active population with deleted event exclusion,Approved,Daily,Blocked,BI COE
+RPT0088,Product Analytics Pipeline coverage Review,Power BI,Executive,BQ038,Pipeline coverage,rolling 30 day active population with deleted event exclusion,Missing,Weekly,Validated,BI COE
+RPT0089,Product Analytics Active product usage Review,Looker,Executive,BQ038,Active product usage,bookings to revenue bridge with credit memo exclusion,Missing,Weekly,Needs SME review,Domain Ops
+RPT0090,Product Analytics Net revenue Review,Looker,Finance,BQ038,Net revenue,bookings to revenue bridge with credit memo exclusion,Approved,Hourly,Blocked,Analytics
+RPT0091,Product Analytics Active product usage Review,Looker,Operations,BQ039,Active product usage,calendar month aggregation with late-arriving adjustment,Approved,Daily,Validated,BI COE
+RPT0092,Product Analytics Case resolution time Review,Tableau,Product,BQ039,Case resolution time,bookings to revenue bridge with credit memo exclusion,Missing,Daily,Needs SME review,BI COE
+RPT0093,Product Analytics Net revenue Review,Looker,Executive,BQ040,Net revenue,case lifecycle duration using closed timestamp and business calendar,Approved,Weekly,Validated,Domain Ops
+RPT0094,Product Analytics Pipeline coverage Review,Looker,Executive,BQ040,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Needs revision,Weekly,Needs SME review,Domain Ops
+RPT0095,Supply Chain Customer retention Review,Power BI,Operations,BQ041,Customer retention,calendar month aggregation with late-arriving adjustment,Needs revision,Hourly,Needs SME review,Domain Ops
+RPT0096,Supply Chain Customer retention Review,Looker,Finance,BQ041,Customer retention,case lifecycle duration using closed timestamp and business calendar,Missing,Daily,Blocked,BI COE
+RPT0097,Supply Chain Customer retention Review,Power BI,Product,BQ042,Customer retention,rolling 30 day active population with deleted event exclusion,Approved,Weekly,Needs SME review,Domain Ops
+RPT0098,Supply Chain Pipeline coverage Review,Tableau,Operations,BQ042,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Missing,Daily,Needs SME review,Analytics
+RPT0099,Supply Chain Case resolution time Review,Looker,Sales,BQ042,Case resolution time,calendar month aggregation with late-arriving adjustment,Missing,Weekly,Blocked,BI COE
+RPT0100,Supply Chain Pipeline coverage Review,Tableau,Operations,BQ043,Pipeline coverage,calendar month aggregation with late-arriving adjustment,Missing,Hourly,Blocked,Domain Ops
+RPT0101,Supply Chain Net revenue Review,Looker,Operations,BQ044,Net revenue,rolling 30 day active population with deleted event exclusion,Needs revision,Weekly,Validated,Analytics
+RPT0102,Supply Chain Order cycle time Review,Tableau,Operations,BQ045,Order cycle time,case lifecycle duration using closed timestamp and business calendar,Needs revision,Hourly,Needs SME review,Analytics
+RPT0103,Supply Chain Order cycle time Review,Power BI,Executive,BQ046,Order cycle time,rolling 30 day active population with deleted event exclusion,Needs revision,Hourly,Blocked,Domain Ops
+RPT0104,Supply Chain Order cycle time Review,Looker,Executive,BQ046,Order cycle time,bookings to revenue bridge with credit memo exclusion,Missing,Hourly,Validated,BI COE
+RPT0105,Supply Chain Case resolution time Review,Power BI,Sales,BQ046,Case resolution time,rolling 30 day active population with deleted event exclusion,Missing,Daily,Validated,Analytics
+RPT0106,Supply Chain Customer retention Review,Power BI,Finance,BQ047,Customer retention,rolling 30 day active population with deleted event exclusion,Missing,Hourly,Needs SME review,Analytics
+RPT0107,Supply Chain Net revenue Review,Tableau,Product,BQ047,Net revenue,rolling 30 day active population with deleted event exclusion,Missing,Weekly,Blocked,Analytics
+RPT0108,Supply Chain Customer retention Review,Tableau,Finance,BQ047,Customer retention,calendar month aggregation with late-arriving adjustment,Needs revision,Daily,Needs SME review,Domain Ops
+RPT0109,Supply Chain Net revenue Review,Tableau,Finance,BQ048,Net revenue,case lifecycle duration using closed timestamp and business calendar,Approved,Daily,Needs SME review,Domain Ops
+RPT0110,Supply Chain Order cycle time Review,Looker,Executive,BQ048,Order cycle time,bookings to revenue bridge with credit memo exclusion,Missing,Weekly,Needs SME review,Analytics

@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "generate": "python3 scripts/generate_governance_data.py",
     "start": "python3 -m http.server 4173",
     "analyze": "python3 scripts/score_operating_data.py"
   }

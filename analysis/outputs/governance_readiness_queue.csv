@@ -1,0 +1,49 @@
+asset_id,full_table_name,domain,owner_team,criticality,row_count,monthly_query_count,bi_dependency_count,definition_coverage_pct,freshness_attainment_pct,lineage_confidence_pct,quality_failures,quality_warnings,missing_definitions,blocked_reports,overdue_access_reviews,readiness_score,priority_score,certification_lane
+BQ013,analytics-prod.cx_curated.support_case_fact,Customer Experience,Data Platform,Tier 1,324872439,1428,12,76.2,94.2,45.8,0,2,2,1,1,63.9,69.7,Remediate before BI use
+BQ030,analytics-prod.marketing_curated.invoice_line_items,Marketing,Data Platform,Tier 2,352311586,2560,12,69.9,88.9,83.2,0,2,3,1,1,67.4,56.8,Remediate before BI use
+BQ044,analytics-prod.supply_chain_curated.campaign_performance_daily,Supply Chain,Domain Ops,Tier 1,253262270,1008,12,76.7,92.1,84.9,0,1,1,0,0,91.0,56.7,Ready to certify
+BQ015,analytics-prod.cx_curated.product_usage_events,Customer Experience,BI COE,Tier 1,517241268,364,2,61.2,95.4,80.2,1,2,5,1,0,56.1,55.5,Remediate before BI use
+BQ017,analytics-prod.finance_curated.account_daily_snapshot,Finance,Analytics,Tier 1,403928981,3496,5,43.8,76.8,97.9,1,0,5,1,0,57.3,55.1,Remediate before BI use
+BQ027,analytics-prod.marketing_curated.subscription_events,Marketing,Data Platform,Tier 3,736802398,1839,9,69.5,99.9,73.5,2,0,1,1,0,70.9,55.0,Validate with owners
+BQ022,analytics-prod.finance_curated.invoice_line_items,Finance,Analytics,Tier 2,218777576,2691,9,85.8,100,90.4,1,1,2,1,0,72.0,54.4,Validate with owners
+BQ002,analytics-prod.crm_curated.customer_profile_dim,Revenue Operations,BI COE,Tier 1,711771909,2134,7,88.4,81.0,88.0,1,1,1,0,0,78.5,53.7,Validate with owners
+BQ036,analytics-prod.product_curated.campaign_performance_daily,Product Analytics,Analytics,Tier 1,247643129,3384,9,80.7,73.7,80.5,0,0,0,2,0,80.6,53.7,Validate with owners
+BQ031,analytics-prod.marketing_curated.product_usage_events,Marketing,Domain Ops,Tier 1,132628497,3495,12,67.7,87.2,85.6,0,3,1,0,1,81.2,53.6,Validate with owners
+BQ004,analytics-prod.crm_curated.campaign_performance_daily,Revenue Operations,Data Platform,Tier 1,553276696,418,14,80.4,83.3,84.2,1,0,1,1,0,79.0,53.1,Validate with owners
+BQ033,analytics-prod.product_curated.account_daily_snapshot,Product Analytics,BI COE,Tier 3,144245128,2963,14,92.5,92.0,93.2,0,3,0,0,1,86.0,51.5,Ready to certify
+BQ046,analytics-prod.supply_chain_curated.invoice_line_items,Supply Chain,Domain Ops,Tier 2,185601056,396,13,73.0,100.0,93.3,0,1,2,1,1,74.0,50.3,Validate with owners
+BQ014,analytics-prod.cx_curated.invoice_line_items,Customer Experience,Data Platform,Tier 1,603076080,938,10,81.7,98.5,72.6,1,2,1,1,1,69.8,47.7,Validate with owners
+BQ018,analytics-prod.finance_curated.customer_profile_dim,Finance,BI COE,Tier 1,553127678,3247,9,70.0,73.3,57.6,0,3,3,0,1,66.4,47.5,Remediate before BI use
+BQ028,analytics-prod.marketing_curated.campaign_performance_daily,Marketing,Analytics,Tier 3,44317983,3526,14,94.2,94.0,75.0,2,1,0,2,0,63.2,46.9,Remediate before BI use
+BQ032,analytics-prod.marketing_curated.executive_kpi_mart,Marketing,Data Platform,Tier 2,159782582,2182,7,74.0,100,71.6,0,1,1,2,0,70.6,46.3,Validate with owners
+BQ024,analytics-prod.finance_curated.executive_kpi_mart,Finance,BI COE,Tier 2,230562836,2917,12,83.1,90.5,93.8,0,3,1,0,1,79.0,46.1,Validate with owners
+BQ048,analytics-prod.supply_chain_curated.executive_kpi_mart,Supply Chain,Domain Ops,Tier 1,468106760,1233,9,99.8,86.7,95.5,0,2,0,0,1,81.1,45.7,Validate with owners
+BQ006,analytics-prod.crm_curated.invoice_line_items,Revenue Operations,Data Platform,Tier 3,619072118,1322,7,75.0,99.5,91.1,1,2,2,1,1,68.0,45.0,Validate with owners
+BQ034,analytics-prod.product_curated.customer_profile_dim,Product Analytics,Data Platform,Tier 2,711821904,463,12,98.8,100,82.1,1,1,1,2,0,70.5,45.0,Validate with owners
+BQ011,analytics-prod.cx_curated.subscription_events,Customer Experience,Analytics,Tier 1,129827951,1980,2,66.2,77.7,70.8,1,2,1,0,0,74.0,44.3,Validate with owners
+BQ026,analytics-prod.marketing_curated.customer_profile_dim,Marketing,Analytics,Tier 3,504474925,2845,13,81.8,83.4,68.1,0,2,2,1,1,66.1,43.7,Remediate before BI use
+BQ023,analytics-prod.finance_curated.product_usage_events,Finance,Domain Ops,Tier 2,56578655,1730,1,66.2,87.2,70.4,0,2,4,1,0,65.6,43.1,Remediate before BI use
+BQ038,analytics-prod.product_curated.invoice_line_items,Product Analytics,Domain Ops,Tier 2,615363258,2147,6,77.6,84.5,85.2,1,1,3,2,0,57.5,43.0,Remediate before BI use
+BQ029,analytics-prod.marketing_curated.support_case_fact,Marketing,BI COE,Tier 2,158270803,3327,12,69.8,67.6,96.2,0,0,5,0,0,73.7,40.8,Validate with owners
+BQ040,analytics-prod.product_curated.executive_kpi_mart,Product Analytics,BI COE,Tier 2,513672755,2093,11,100,90.2,91.5,3,0,0,0,0,76.0,40.5,Validate with owners
+BQ025,analytics-prod.marketing_curated.account_daily_snapshot,Marketing,Domain Ops,Tier 1,549394238,2007,5,61.1,94.9,79.6,0,1,5,1,0,67.0,40.0,Remediate before BI use
+BQ012,analytics-prod.cx_curated.campaign_performance_daily,Customer Experience,Analytics,Tier 2,186632824,2932,5,98.2,77.9,89.1,3,0,0,1,0,65.6,39.9,Remediate before BI use
+BQ007,analytics-prod.crm_curated.product_usage_events,Revenue Operations,Data Platform,Tier 1,453461013,1759,6,62.5,86.7,55.4,0,2,4,1,0,60.7,39.7,Remediate before BI use
+BQ020,analytics-prod.finance_curated.campaign_performance_daily,Finance,Data Platform,Tier 1,222179101,3718,1,90.3,96.5,75.1,0,3,0,0,0,85.2,39.7,Ready to certify
+BQ003,analytics-prod.crm_curated.subscription_events,Revenue Operations,Data Platform,Tier 1,371016614,176,10,65.2,91.1,80.7,0,0,1,0,2,85.2,37.7,Ready to certify
+BQ035,analytics-prod.product_curated.subscription_events,Product Analytics,Analytics,Tier 1,638676755,366,1,94.7,96.3,95.4,0,1,0,3,1,68.0,37.6,Validate with owners
+BQ047,analytics-prod.supply_chain_curated.product_usage_events,Supply Chain,BI COE,Tier 3,421028367,1804,10,91.1,88.6,97.1,0,1,0,1,1,82.6,35.6,Validate with owners
+BQ001,analytics-prod.crm_curated.account_daily_snapshot,Revenue Operations,Analytics,Tier 3,303310485,1093,4,52.5,90.9,86.7,0,1,3,0,0,83.0,35.0,Ready to certify
+BQ045,analytics-prod.supply_chain_curated.support_case_fact,Supply Chain,BI COE,Tier 2,506514021,295,2,51.9,100,68.6,0,2,3,0,1,76.0,34.7,Validate with owners
+BQ037,analytics-prod.product_curated.support_case_fact,Product Analytics,Data Platform,Tier 2,433464250,2193,1,100,90.2,96.0,2,1,0,0,0,79.0,34.1,Validate with owners
+BQ019,analytics-prod.finance_curated.subscription_events,Finance,BI COE,Tier 1,155746438,246,5,59.3,90.4,77.8,1,1,2,1,0,68.7,34.0,Validate with owners
+BQ008,analytics-prod.crm_curated.executive_kpi_mart,Revenue Operations,Analytics,Tier 3,35571992,3894,5,71.6,83.2,95.4,2,2,2,0,0,64.1,32.8,Remediate before BI use
+BQ009,analytics-prod.cx_curated.account_daily_snapshot,Customer Experience,BI COE,Tier 3,495205269,1199,5,92.6,93.8,72.8,1,2,1,1,0,70.8,32.2,Validate with owners
+BQ039,analytics-prod.product_curated.product_usage_events,Product Analytics,Analytics,Tier 2,159014666,1446,12,94.8,93.9,96.4,1,0,0,0,0,92.0,32.0,Validate with owners
+BQ042,analytics-prod.supply_chain_curated.customer_profile_dim,Supply Chain,Data Platform,Tier 2,707636574,1767,9,100,100,54.5,0,3,0,1,0,76.5,31.5,Validate with owners
+BQ021,analytics-prod.finance_curated.support_case_fact,Finance,Analytics,Tier 3,155848992,2258,6,79.7,89.1,85.1,0,3,2,0,0,82.7,28.3,Ready to certify
+BQ041,analytics-prod.supply_chain_curated.account_daily_snapshot,Supply Chain,Domain Ops,Tier 3,661868135,2027,1,79.2,91.2,65.3,1,4,0,1,1,62.5,23.8,Remediate before BI use
+BQ043,analytics-prod.supply_chain_curated.subscription_events,Supply Chain,BI COE,Tier 2,363749066,1612,5,67.5,87.6,100,0,0,2,1,0,84.3,23.1,Validate with owners
+BQ010,analytics-prod.cx_curated.customer_profile_dim,Customer Experience,Data Platform,Tier 2,160725050,382,1,88.6,94.3,63.8,0,2,0,0,0,90.2,20.9,Ready to certify
+BQ005,analytics-prod.crm_curated.support_case_fact,Revenue Operations,Analytics,Tier 2,633464884,2353,3,78.0,97.4,100,0,3,2,0,0,77.0,20.4,Validate with owners
+BQ016,analytics-prod.cx_curated.executive_kpi_mart,Customer Experience,Domain Ops,Tier 3,724328133,1353,1,74.1,96.5,93.6,0,1,1,1,1,79.0,15.9,Validate with owners

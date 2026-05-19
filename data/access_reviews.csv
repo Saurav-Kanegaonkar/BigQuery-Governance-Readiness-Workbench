@@ -1,0 +1,145 @@
+access_id,asset_id,principal_group,access_level,business_purpose,last_reviewed,review_status,policy_exception
+ACC0001,BQ001,crm-viewer,Viewer,recurring executive reporting,2025-12-02,Due in 30 days,No
+ACC0002,BQ001,crm-editor,Editor,self-service BI analysis,2026-03-26,Due in 30 days,No
+ACC0003,BQ001,crm-service-account,Service account,pipeline orchestration,2025-11-24,Current,No
+ACC0004,BQ002,crm-viewer,Viewer,recurring executive reporting,2025-10-24,Current,No
+ACC0005,BQ002,crm-editor,Editor,self-service BI analysis,2026-04-04,Current,No
+ACC0006,BQ002,crm-service-account,Service account,self-service BI analysis,2026-02-28,Due in 30 days,No
+ACC0007,BQ003,crm-viewer,Viewer,self-service BI analysis,2026-01-29,Overdue,No
+ACC0008,BQ003,crm-editor,Editor,finance close reconciliation,2026-02-28,Current,No
+ACC0009,BQ003,crm-service-account,Service account,finance close reconciliation,2026-02-22,Overdue,No
+ACC0010,BQ004,crm-viewer,Viewer,pipeline orchestration,2025-12-28,Due in 30 days,No
+ACC0011,BQ004,crm-editor,Editor,recurring executive reporting,2026-04-13,Current,No
+ACC0012,BQ004,crm-service-account,Service account,pipeline orchestration,2026-04-25,Due in 30 days,No
+ACC0013,BQ005,crm-viewer,Viewer,finance close reconciliation,2026-05-06,Current,No
+ACC0014,BQ005,crm-editor,Editor,self-service BI analysis,2026-02-02,Current,No
+ACC0015,BQ005,crm-service-account,Service account,pipeline orchestration,2025-11-28,Current,No
+ACC0016,BQ006,crm-viewer,Viewer,finance close reconciliation,2026-03-01,Overdue,No
+ACC0017,BQ006,crm-editor,Editor,pipeline orchestration,2025-10-22,Due in 30 days,No
+ACC0018,BQ006,crm-service-account,Service account,finance close reconciliation,2025-11-27,Due in 30 days,No
+ACC0019,BQ007,crm-viewer,Viewer,recurring executive reporting,2025-10-25,Due in 30 days,No
+ACC0020,BQ007,crm-editor,Editor,self-service BI analysis,2026-03-16,Current,No
+ACC0021,BQ007,crm-service-account,Service account,self-service BI analysis,2026-03-06,Due in 30 days,No
+ACC0022,BQ008,crm-viewer,Viewer,finance close reconciliation,2025-12-15,Due in 30 days,No
+ACC0023,BQ008,crm-editor,Editor,finance close reconciliation,2025-11-22,Due in 30 days,No
+ACC0024,BQ008,crm-service-account,Service account,finance close reconciliation,2025-10-16,Due in 30 days,No
+ACC0025,BQ009,cx-viewer,Viewer,self-service BI analysis,2026-03-06,Due in 30 days,No
+ACC0026,BQ009,cx-editor,Editor,recurring executive reporting,2026-03-27,Current,No
+ACC0027,BQ009,cx-service-account,Service account,finance close reconciliation,2025-11-11,Current,No
+ACC0028,BQ010,cx-viewer,Viewer,pipeline orchestration,2025-11-28,Current,No
+ACC0029,BQ010,cx-editor,Editor,finance close reconciliation,2025-10-24,Due in 30 days,No
+ACC0030,BQ010,cx-service-account,Service account,pipeline orchestration,2025-12-17,Current,No
+ACC0031,BQ011,cx-viewer,Viewer,pipeline orchestration,2026-02-09,Due in 30 days,No
+ACC0032,BQ011,cx-editor,Editor,finance close reconciliation,2025-11-21,Due in 30 days,No
+ACC0033,BQ011,cx-service-account,Service account,pipeline orchestration,2025-09-30,Current,No
+ACC0034,BQ012,cx-viewer,Viewer,finance close reconciliation,2026-02-25,Current,No
+ACC0035,BQ012,cx-editor,Editor,recurring executive reporting,2025-12-02,Current,No
+ACC0036,BQ012,cx-service-account,Service account,pipeline orchestration,2025-10-20,Due in 30 days,No
+ACC0037,BQ013,cx-viewer,Viewer,self-service BI analysis,2025-09-30,Current,No
+ACC0038,BQ013,cx-editor,Editor,pipeline orchestration,2025-12-18,Current,No
+ACC0039,BQ013,cx-service-account,Service account,pipeline orchestration,2026-04-21,Overdue,Yes
+ACC0040,BQ014,cx-viewer,Viewer,pipeline orchestration,2026-01-29,Current,No
+ACC0041,BQ014,cx-editor,Editor,pipeline orchestration,2026-01-10,Overdue,No
+ACC0042,BQ014,cx-service-account,Service account,finance close reconciliation,2026-04-11,Current,No
+ACC0043,BQ015,cx-viewer,Viewer,recurring executive reporting,2025-09-22,Due in 30 days,No
+ACC0044,BQ015,cx-editor,Editor,self-service BI analysis,2025-10-25,Current,No
+ACC0045,BQ015,cx-service-account,Service account,recurring executive reporting,2026-02-26,Due in 30 days,No
+ACC0046,BQ016,cx-viewer,Viewer,finance close reconciliation,2026-01-08,Current,No
+ACC0047,BQ016,cx-editor,Editor,finance close reconciliation,2025-11-13,Due in 30 days,No
+ACC0048,BQ016,cx-service-account,Service account,pipeline orchestration,2025-09-27,Overdue,No
+ACC0049,BQ017,finance-viewer,Viewer,recurring executive reporting,2026-02-16,Current,No
+ACC0050,BQ017,finance-editor,Editor,pipeline orchestration,2025-10-10,Current,No
+ACC0051,BQ017,finance-service-account,Service account,recurring executive reporting,2025-11-22,Current,No
+ACC0052,BQ018,finance-viewer,Viewer,self-service BI analysis,2025-10-06,Overdue,No
+ACC0053,BQ018,finance-editor,Editor,self-service BI analysis,2025-10-09,Current,No
+ACC0054,BQ018,finance-service-account,Service account,pipeline orchestration,2026-04-30,Current,No
+ACC0055,BQ019,finance-viewer,Viewer,recurring executive reporting,2026-02-07,Current,No
+ACC0056,BQ019,finance-editor,Editor,recurring executive reporting,2025-10-21,Current,No
+ACC0057,BQ019,finance-service-account,Service account,pipeline orchestration,2026-04-02,Current,No
+ACC0058,BQ020,finance-viewer,Viewer,finance close reconciliation,2026-02-02,Due in 30 days,No
+ACC0059,BQ020,finance-editor,Editor,self-service BI analysis,2026-04-29,Current,No
+ACC0060,BQ020,finance-service-account,Service account,finance close reconciliation,2026-04-28,Current,No
+ACC0061,BQ021,finance-viewer,Viewer,pipeline orchestration,2025-11-23,Current,No
+ACC0062,BQ021,finance-editor,Editor,finance close reconciliation,2025-11-13,Current,No
+ACC0063,BQ021,finance-service-account,Service account,self-service BI analysis,2025-09-24,Current,No
+ACC0064,BQ022,finance-viewer,Viewer,finance close reconciliation,2025-12-28,Current,No
+ACC0065,BQ022,finance-editor,Editor,self-service BI analysis,2026-03-12,Current,No
+ACC0066,BQ022,finance-service-account,Service account,recurring executive reporting,2026-04-24,Current,No
+ACC0067,BQ023,finance-viewer,Viewer,self-service BI analysis,2025-12-25,Due in 30 days,No
+ACC0068,BQ023,finance-editor,Editor,pipeline orchestration,2025-11-18,Current,No
+ACC0069,BQ023,finance-service-account,Service account,finance close reconciliation,2026-02-15,Current,No
+ACC0070,BQ024,finance-viewer,Viewer,recurring executive reporting,2026-03-23,Due in 30 days,No
+ACC0071,BQ024,finance-editor,Editor,self-service BI analysis,2026-04-27,Current,No
+ACC0072,BQ024,finance-service-account,Service account,finance close reconciliation,2025-10-17,Overdue,Yes
+ACC0073,BQ025,marketing-viewer,Viewer,recurring executive reporting,2026-04-21,Current,No
+ACC0074,BQ025,marketing-editor,Editor,self-service BI analysis,2025-12-11,Due in 30 days,No
+ACC0075,BQ025,marketing-service-account,Service account,self-service BI analysis,2026-02-12,Current,No
+ACC0076,BQ026,marketing-viewer,Viewer,self-service BI analysis,2025-10-29,Overdue,Yes
+ACC0077,BQ026,marketing-editor,Editor,finance close reconciliation,2026-03-08,Current,No
+ACC0078,BQ026,marketing-service-account,Service account,recurring executive reporting,2026-04-01,Current,No
+ACC0079,BQ027,marketing-viewer,Viewer,finance close reconciliation,2026-02-20,Current,No
+ACC0080,BQ027,marketing-editor,Editor,pipeline orchestration,2026-03-09,Current,No
+ACC0081,BQ027,marketing-service-account,Service account,self-service BI analysis,2025-12-30,Current,No
+ACC0082,BQ028,marketing-viewer,Viewer,recurring executive reporting,2026-04-17,Current,No
+ACC0083,BQ028,marketing-editor,Editor,pipeline orchestration,2025-12-18,Due in 30 days,No
+ACC0084,BQ028,marketing-service-account,Service account,recurring executive reporting,2026-03-22,Current,No
+ACC0085,BQ029,marketing-viewer,Viewer,finance close reconciliation,2026-02-25,Current,No
+ACC0086,BQ029,marketing-editor,Editor,finance close reconciliation,2025-10-18,Current,No
+ACC0087,BQ029,marketing-service-account,Service account,pipeline orchestration,2026-03-04,Current,No
+ACC0088,BQ030,marketing-viewer,Viewer,recurring executive reporting,2025-12-13,Current,No
+ACC0089,BQ030,marketing-editor,Editor,finance close reconciliation,2025-10-26,Overdue,No
+ACC0090,BQ030,marketing-service-account,Service account,finance close reconciliation,2026-04-09,Current,No
+ACC0091,BQ031,marketing-viewer,Viewer,finance close reconciliation,2025-12-22,Due in 30 days,No
+ACC0092,BQ031,marketing-editor,Editor,pipeline orchestration,2025-12-05,Overdue,No
+ACC0093,BQ031,marketing-service-account,Service account,finance close reconciliation,2025-12-07,Current,No
+ACC0094,BQ032,marketing-viewer,Viewer,self-service BI analysis,2025-10-18,Current,No
+ACC0095,BQ032,marketing-editor,Editor,self-service BI analysis,2025-10-12,Current,No
+ACC0096,BQ032,marketing-service-account,Service account,pipeline orchestration,2025-12-21,Current,No
+ACC0097,BQ033,product-viewer,Viewer,finance close reconciliation,2026-03-16,Current,No
+ACC0098,BQ033,product-editor,Editor,self-service BI analysis,2025-09-23,Overdue,No
+ACC0099,BQ033,product-service-account,Service account,self-service BI analysis,2025-09-25,Due in 30 days,No
+ACC0100,BQ034,product-viewer,Viewer,finance close reconciliation,2026-02-20,Current,No
+ACC0101,BQ034,product-editor,Editor,self-service BI analysis,2025-12-31,Due in 30 days,No
+ACC0102,BQ034,product-service-account,Service account,self-service BI analysis,2025-12-30,Current,No
+ACC0103,BQ035,product-viewer,Viewer,recurring executive reporting,2026-04-25,Current,No
+ACC0104,BQ035,product-editor,Editor,recurring executive reporting,2026-03-05,Overdue,Yes
+ACC0105,BQ035,product-service-account,Service account,pipeline orchestration,2026-01-28,Current,No
+ACC0106,BQ036,product-viewer,Viewer,self-service BI analysis,2026-01-11,Current,No
+ACC0107,BQ036,product-editor,Editor,finance close reconciliation,2026-04-06,Current,No
+ACC0108,BQ036,product-service-account,Service account,self-service BI analysis,2026-01-11,Current,No
+ACC0109,BQ037,product-viewer,Viewer,self-service BI analysis,2026-04-28,Current,No
+ACC0110,BQ037,product-editor,Editor,self-service BI analysis,2025-11-22,Due in 30 days,No
+ACC0111,BQ037,product-service-account,Service account,finance close reconciliation,2025-09-23,Current,No
+ACC0112,BQ038,product-viewer,Viewer,finance close reconciliation,2025-11-21,Due in 30 days,No
+ACC0113,BQ038,product-editor,Editor,pipeline orchestration,2026-03-10,Current,No
+ACC0114,BQ038,product-service-account,Service account,self-service BI analysis,2026-01-30,Due in 30 days,No
+ACC0115,BQ039,product-viewer,Viewer,finance close reconciliation,2025-12-11,Current,No
+ACC0116,BQ039,product-editor,Editor,finance close reconciliation,2026-03-28,Current,No
+ACC0117,BQ039,product-service-account,Service account,recurring executive reporting,2026-01-17,Current,No
+ACC0118,BQ040,product-viewer,Viewer,pipeline orchestration,2025-12-24,Current,No
+ACC0119,BQ040,product-editor,Editor,recurring executive reporting,2025-10-17,Current,No
+ACC0120,BQ040,product-service-account,Service account,finance close reconciliation,2026-04-08,Due in 30 days,No
+ACC0121,BQ041,supply_chain-viewer,Viewer,self-service BI analysis,2026-01-31,Due in 30 days,No
+ACC0122,BQ041,supply_chain-editor,Editor,finance close reconciliation,2026-03-22,Current,No
+ACC0123,BQ041,supply_chain-service-account,Service account,finance close reconciliation,2025-12-07,Overdue,No
+ACC0124,BQ042,supply_chain-viewer,Viewer,self-service BI analysis,2025-11-12,Current,No
+ACC0125,BQ042,supply_chain-editor,Editor,finance close reconciliation,2025-11-16,Current,No
+ACC0126,BQ042,supply_chain-service-account,Service account,pipeline orchestration,2025-10-02,Current,No
+ACC0127,BQ043,supply_chain-viewer,Viewer,pipeline orchestration,2026-02-16,Current,No
+ACC0128,BQ043,supply_chain-editor,Editor,finance close reconciliation,2025-12-29,Current,No
+ACC0129,BQ043,supply_chain-service-account,Service account,self-service BI analysis,2026-04-20,Current,No
+ACC0130,BQ044,supply_chain-viewer,Viewer,pipeline orchestration,2026-03-26,Due in 30 days,No
+ACC0131,BQ044,supply_chain-editor,Editor,finance close reconciliation,2026-03-14,Current,No
+ACC0132,BQ044,supply_chain-service-account,Service account,finance close reconciliation,2026-02-11,Due in 30 days,No
+ACC0133,BQ045,supply_chain-viewer,Viewer,pipeline orchestration,2025-11-20,Current,No
+ACC0134,BQ045,supply_chain-editor,Editor,self-service BI analysis,2025-11-16,Current,No
+ACC0135,BQ045,supply_chain-service-account,Service account,recurring executive reporting,2026-01-16,Overdue,No
+ACC0136,BQ046,supply_chain-viewer,Viewer,recurring executive reporting,2025-10-21,Current,No
+ACC0137,BQ046,supply_chain-editor,Editor,finance close reconciliation,2025-11-19,Overdue,Yes
+ACC0138,BQ046,supply_chain-service-account,Service account,self-service BI analysis,2025-12-30,Current,No
+ACC0139,BQ047,supply_chain-viewer,Viewer,recurring executive reporting,2026-05-03,Current,No
+ACC0140,BQ047,supply_chain-editor,Editor,self-service BI analysis,2025-11-29,Due in 30 days,No
+ACC0141,BQ047,supply_chain-service-account,Service account,finance close reconciliation,2025-10-06,Overdue,No
+ACC0142,BQ048,supply_chain-viewer,Viewer,self-service BI analysis,2026-02-13,Current,No
+ACC0143,BQ048,supply_chain-editor,Editor,recurring executive reporting,2026-03-25,Current,No
+ACC0144,BQ048,supply_chain-service-account,Service account,recurring executive reporting,2025-11-27,Overdue,Yes
